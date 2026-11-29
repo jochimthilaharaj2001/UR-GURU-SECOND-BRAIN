@@ -13,7 +13,7 @@ The source BRD states **stakeholder sign-off still required**, product owner **T
 
 | ID | Decision required | Suggested owner (BRD) | Potential impact | Status |
 |---|---|---|---|---|
-| OD-01 | Teacher evidence and screening policy | Product / Legal / Operations | R1 teacher approval | PENDING APPROVAL |
+| OD-01 | Teacher evidence and screening policy (Operational baseline defined: 8-stage pipeline including Admin Precheck, HR Meet interview with physical NIC inspection, and Final Admin Approval; certificates omitted in favor of 3 private images: NIC Front, NIC Back, Face Photo) | Product / Legal / Operations | R1 teacher approval | PENDING APPROVAL (Operational specification defined; stakeholder sign-off pending) |
 | OD-02 | Demo rights/ownership, upload/approval SLA, public preview rules, free duration/count and optional viewer analytics/consent | Product / Legal / Operations | R1 DemoVideo | PENDING APPROVAL |
 | OD-03 | Commission rate/base, taxes, charges and revenue recognition | Sponsor / Finance | R1 financial calculations | PENDING APPROVAL |
 | OD-04 | Refunds, partial refunds, dispute, earnings and payout rules | Finance / Legal | R1 finance + cancellations | PENDING APPROVAL |

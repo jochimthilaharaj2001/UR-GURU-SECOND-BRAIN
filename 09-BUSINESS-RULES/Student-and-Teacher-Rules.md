@@ -16,7 +16,11 @@ G.C.E. A/L Grades 12–13; launch curriculum is **Biological Science (Bio)** and
 | UG-RULE-006 | Account states include Pending Verification, Active, Locked, Suspended and Closed; recovery and logout must invalidate applicable sessions. | BRD §6.1 p.5 | AC-02 | Review baseline |
 | UG-RULE-007 | Registration and recovery must not reveal the existence of another person’s account through identity-enumeration responses. | BRD §13 p.9 | AC-02 | Review baseline |
 | UG-RULE-008 | Only approved, active teachers and their eligible public class offerings appear in discovery. | BRD §6.2 p.5 | AC-05, AC-06 | Review baseline |
-| UG-RULE-009 | Teacher verification follows Draft → Submitted → Needs Information → Approved/Rejected/Suspended, recording actor, timestamp and reason for decisions. | BRD §6.2 p.5 | AC-05 | Review baseline |
+| UG-RULE-009 | Teacher verification follows an 8-stage lifecycle: Personal Registration → Email OTP Confirmation → Teaching Application (Draft/Submitted) → Admin Precheck (`Prechecked`/`MoreInformation`) → HR Interview (`Passed`/`Failed`/`MoreInformation`) → Final Admin Review (`Approve`/`MoreInformation`/`Reject`/`Reopen`). Every stage records reviewer ID, UTC timestamp, and decision reason. | BRD §6.2 p.5, Identity spec | AC-05, AC-05d | Review baseline |
+| UG-RULE-009a | Teacher personal registration requires email, password, full name, NIC number, date of birth, contact number, district/city, and optional headline. Duplicate email returns generic 202; potential duplicate NICs (across old and new formats) are flagged for staff review without auto-rejecting. | Identity spec §1 | AC-05a | Review baseline |
+| UG-RULE-009b | Automated NIC consistency check evaluates 9-digit+V/X and 12-digit formats and matches encoded DOB against entered DOB (including leap years). Mismatch records a non-blocking "Invalid NIC number" warning; automated checks must NEVER be designated or recorded as official "DRP verified". | Identity spec §2 | AC-03, AC-05b | Review baseline |
+| UG-RULE-009c | Teaching application captures current occupation, teaching experience (years/months), intended A/L subjects, medium, and 3 private images (NIC front, NIC back, face photo ≤ 5 MB). Qualification certificates are omitted from this onboarding flow. Images are strictly private and never exposed publicly. | Identity spec §4 | AC-05c | Review baseline |
+| UG-RULE-009d | Final administrative approval strictly requires confirmed email, complete submitted application, successful Admin Precheck, and Passed HR Interview (with physical NIC inspection over Google Meet). A recorded Failed HR interview strictly blocks Final Approval. | Identity spec §6–7 | AC-05d | Review baseline |
 | UG-RULE-010 | Teachers cannot self-approve identity/qualification verification or publish paid offerings before approval. | BRD §4 p.4, §6.2 p.5 | AC-05 | Review baseline |
 | UG-RULE-011 | Teacher listings may expose authorized subjects, medium, schedules, price and approved demo availability, not private evidence, rosters, payments or contacts. | BRD §6.2 p.5 | AC-06 | Review baseline |
 | UG-RULE-012 | Ratings remain disabled until a moderation, eligibility and anti-fraud policy is approved. | BRD §6.2 p.5 | — | Pending policy OD-01 |
@@ -27,6 +31,10 @@ G.C.E. A/L Grades 12–13; launch curriculum is **Biological Science (Bio)** and
 - StudentSubject selection cannot create Enrollment or Entitlement.
 - Suspended/unverified teacher cannot publish or expose private verification evidence.
 - An unknown email address should not be disclosed through account recovery messages.
+- Teacher registration captures DOB, contact number, district/city, NIC; non-blocking NIC format/DOB mismatch warning.
+- Potential duplicate NICs across old/new formats are flagged for staff review without rejecting registration.
+- Teaching application requires 3 private images (NIC front, back, face) without requiring certificate uploads.
+- Final approval is blocked if Admin Precheck is missing or HR interview is failed/unconducted.
 
 ## Open decisions
 Teacher screening and ratings: **OD-01**. Guardian consent and NIC policy: **OD-15, OD-19**.

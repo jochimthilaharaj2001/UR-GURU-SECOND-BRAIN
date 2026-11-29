@@ -6,15 +6,22 @@
 
 ## SJ-02 — Teacher onboarding and verification (R1)
 
-**Source:** BRD §6.2 p. 5, §12 p. 8. **BR-02/14; candidate AC-05.**
+**Source:** BRD §6.2 p. 5, §12 p. 8; Identity & Onboarding Specification. **BR-02/14/22; candidate AC-05, AC-05a–e.**
 
-1. Teacher creates an account and starts a verification application.
-2. Teacher uploads required identity/qualification evidence and declares subjects/medium, following an **approved** evidence standard (OD-01).
-3. Review transitions through `Draft → Submitted → Needs Information / Approved / Rejected / Suspended` as appropriate.
-4. Reviewer action records actor, timestamp and reason; teacher cannot approve self.
-5. Only an **approved active** teacher can publish classes or submit publishable approved-content assets.
+The prospective A/L teacher completes an 8-stage onboarding, screening, and verification workflow:
 
-**Exceptions:** Expired/missing evidence, needs information, rejection, suspension. Suspension requires existing paid learners' continuity policy; do not silently remove live obligations.
+1. **Personal Registration:** Teacher provides email, password, full name, Sri Lankan NIC number, date of birth, contact number, district or city of residence, and an optional profile headline. System creates a teacher account in `Pending` state (no automatic sign-in). Duplicate email yields a generic 202 to avoid identity enumeration. Possible duplicate NICs (across 9-digit+V/X and 12-digit formats) are flagged for staff review without auto-rejecting.
+2. **NIC Consistency Check:** Automated engine checks NIC structure and matches encoded birth date against entered date of birth (including leap years). Mismatch records an `"Invalid NIC number"` warning. The warning is non-blocking (registration, verification, and application proceed); automated checks are never designated as official "DRP verified".
+3. **Email Confirmation:** A 6-digit OTP code is emailed to the teacher. Confirmation is strictly required before signing in and accessing the teaching application. 10-minute expiry, single-use, 60s cooldown. Phone numbers are recorded without SMS OTP in current release.
+4. **Teaching Application (Draft / Resume):** Teacher completes application with draft autosave/resume: current occupation, teaching experience (years and additional months), intended A/L subjects (from active catalogue), teaching medium, and 3 private identity images: Front NIC, Back NIC, and Facial photograph (PNG/JPEG ≤ 5 MB). Qualification and certificate uploads are omitted from this flow. Images remain strictly private and are never exposed publicly. Submitting transitions status to `Pending review`.
+5. **Administrative Precheck:** Authorized administrator examines submitted details, NIC warnings, duplicate flags, and private images. Admin records reason, staff ID, and UTC timestamp, deciding `Prechecked` (qualifying applicant for HR interview) or `More information` (teacher corrects and resubmits). Teacher holding an admin role cannot review own application.
+6. **HR Interview (Google Meet):** After successful precheck, HR contacts teacher and schedules a video interview (Meet link entered manually by HR, stored in UTC, presented to clients in `Asia/Colombo`). During call, HR verifies applicant against their physical NIC. HR records outcome (`Passed`, `Failed`, or `More information required`) with rationale, staff ID, and timestamp. Appointment rescheduling and history are preserved.
+7. **Final Administrative Decision:** Authorized administrator evaluates complete dossier and records decision (`Approve`, `Request more information`, `Reject`, or `Reopen` for previously rejected applications) with reason, staff ID, and timestamp. Approval strictly requires: confirmed email, complete submitted application, successful Admin Precheck after latest submission, and Passed HR Interview after that precheck. A failed HR interview strictly blocks approval. Approved flagged NIC requires recorded rationale. Retriable email notification is dispatched.
+8. **Access After Decision:** Unapproved teachers retain access only to onboarding, application status, and interview appointment details; class, batch, and demo creation capabilities remain restricted. Upon approval, active teacher signs in again to receive an approved session and access class management. Suspended or inactive accounts are blocked from publishing and active delivery.
+
+**Exceptions:** Missing/unreadable NIC images, invalid NIC warning, duplicate NIC flag, needs more information, HR interview failed, rejection, suspension. Suspension requires existing paid learners' continuity policy; do not silently remove live obligations.
+
+**Implementation note:** Backend services and contracts are implemented (`URGuru.Api`). Frontend 2-page registration wizard and Admin/HR management portals remain pending. Older generic identity document upload endpoints referencing qualification certificates are superseded by the 3-image teaching application flow.
 
 ## SJ-04 — Teacher submits optional demo (R1)
 

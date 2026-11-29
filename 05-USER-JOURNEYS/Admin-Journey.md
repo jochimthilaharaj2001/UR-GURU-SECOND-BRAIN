@@ -22,7 +22,35 @@ BRD §4 p. 4 distinguishes **Admin/Operations**, **Academic Reviewer**, **Financ
 
 ## Teacher verification moderation (R1)
 
-Approve/reject/request details/suspend only according to OD-01 policy. Unapproved teachers must not publish public classes or appear in discovery. Prior paid-student continuity action remains a separate policy decision.
+Teacher verification follows a strict multi-tier vetting pipeline divided across Administrative Precheck, HR Interview, and Final Administrative Review:
+
+1. **Admin Precheck Queue:**
+   - Authorized administrator inspects submitted teaching application: occupation, experience, intended A/L subjects, medium, and 3 private identity images (Front NIC, Back NIC, facial photograph). Qualification certificates are omitted from this flow.
+   - Administrator reviews automated NIC consistency check status (`Valid` vs `Warning` for DOB/structure mismatches) and potential duplicate NIC flags (including equivalences between 9-digit+V/X and 12-digit formats).
+   - Administrator records decision reason, reviewer ID, and UTC timestamp, deciding `Prechecked` (advancing application to HR interview queue) or `MoreInformation` (requesting teacher corrections).
+   - Teachers holding admin roles are strictly prohibited from reviewing their own applications.
+
+2. **HR Interview Queue & Physical Verification:**
+   - Staff with the `HR` role schedule a video interview via Google Meet (`scheduledAtUtc`, manual `meetLink`; stored UTC, presented in `Asia/Colombo`).
+   - During the live call, HR conducts human identity verification, comparing the live applicant against their physical NIC document.
+   - HR records outcome: `Passed`, `Failed`, or `MoreInformation` with a mandatory reason, staff ID, and UTC timestamp. Rescheduling and full appointment history are preserved.
+   - Note: The video interview is a manual screening step and must **never** be claimed or recorded as official "DRP verified".
+
+3. **Final Administrative Review Queue:**
+   - Authorized administrator evaluates the complete candidate history, including precheck findings, NIC warnings, duplicate flags, and HR interview notes.
+   - Administrator records decision (`Approve`, `MoreInformation`, `Reject`, or `Reopen` for previously rejected applications) with rationale, staff ID, and UTC timestamp.
+   - **Approval Prerequisites (Strictly Enforced):**
+     1. Email is verified and account is active.
+     2. Teaching application is complete and submitted.
+     3. Admin Precheck was successful after the latest submission.
+     4. HR Interview status is `Passed` after that precheck.
+     - A recorded `Failed` HR interview strictly blocks approval (admin may only Reject or Request More Information).
+     - An application with an NIC warning or duplicate flag may be approved only with an explicitly recorded review rationale.
+     - Decision triggers a retriable email notification.
+
+4. **Post-Decision Access & Enforcement:**
+   - Unapproved, inactive, or suspended teachers are restricted to onboarding status and cannot publish public classes, batches, or demos, nor appear in discovery.
+   - Upon approval, the teacher re-authenticates to obtain an active session and access class management. Prior paid-student continuity action upon teacher suspension remains a separate policy decision.
 
 ## Demo moderation (R1)
 

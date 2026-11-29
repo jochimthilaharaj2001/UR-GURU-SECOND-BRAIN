@@ -22,6 +22,11 @@ The BRD defines **33 acceptance criteria (`AC-01`–`AC-33`)** across pp. 9–10
 | Acceptance ID | Expected result | Execution status |
 |---|---|---|
 | AC-05 | Unapproved teachers cannot publish or appear in public discovery. | NOT EXECUTED / NO EVIDENCE SUPPLIED |
+| AC-05a | Teacher personal registration requires email, password, full name, NIC, DOB, contact number, district/city, and optional headline. Duplicate email returns generic 202 without disclosing account existence; possible duplicate NIC is flagged for staff review without auto-rejecting. | NOT EXECUTED / NO EVIDENCE SUPPLIED |
+| AC-05b | Automated NIC consistency check verifies 9-digit+V/X and 12-digit formats and matches encoded DOB (including leap years); mismatch sets non-blocking "Invalid NIC number" warning; automated checks must never be designated as official "DRP verified". | NOT EXECUTED / NO EVIDENCE SUPPLIED |
+| AC-05c | Teaching application supports draft save/resume, capturing occupation, experience (years/months), active A/L subjects, medium, and 3 private images (NIC front, NIC back, face photo ≤ 5 MB) without requiring qualification certificates; images are kept strictly confidential. | NOT EXECUTED / NO EVIDENCE SUPPLIED |
+| AC-05d | Multi-stage teacher approval strictly requires confirmed email, complete submitted application, successful Admin Precheck, and Passed HR Interview (with physical NIC inspection); a recorded Failed HR interview strictly blocks Final Approval. | NOT EXECUTED / NO EVIDENCE SUPPLIED |
+| AC-05e | Unapproved, inactive, or suspended teachers are restricted to onboarding status and cannot create or publish classes, batches, or demo videos. | NOT EXECUTED / NO EVIDENCE SUPPLIED |
 | AC-06 | Teacher discovery returns approved active subject/medium matches without private information. | NOT EXECUTED / NO EVIDENCE SUPPLIED |
 | AC-07 | A free approved demo may be watched or skipped; absence/failure/skipping never blocks paid enrollment and creates no trial booking or seat reservation. | NOT EXECUTED / NO EVIDENCE SUPPLIED |
 | AC-08 | Paid enrollment and transactional seat reservation safely handle duplicate requests and delayed payments. | NOT EXECUTED / NO EVIDENCE SUPPLIED |
