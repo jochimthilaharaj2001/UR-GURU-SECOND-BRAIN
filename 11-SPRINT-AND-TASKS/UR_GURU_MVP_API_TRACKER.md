@@ -1,8 +1,8 @@
 # UR GURU - MVP 104 API Implementation Tracker
 
-**Overall Progress:** 30/104 APIs Completed (28.8%)
-**Last Updated:** 2026-11-25
-**Primary Backend Dev:** DEV_2 (Identity, Curriculum & Classes Modules Owner)
+**Overall Progress:** 36/104 APIs Completed (34.6%)
+**Last Updated:** 2026-11-29
+**Primary Backend Dev:** DEV_2 (Identity, Curriculum, Classes & Community Modules Owner)
 
 ---
 
@@ -23,7 +23,7 @@
 | Notifications | 3 | 0 | ⚪ Pending (0%) |
 | Admin | 12 | 0 | ⚪ Pending (0%) |
 | Support Safety | 4 | 0 | ⚪ Pending (0%) |
-| Community | 6 | 0 | ⚪ Pending (0%) |
+| Community | 6 | 6 | ✅ Done (100%) |
 
 ---
 
@@ -187,9 +187,9 @@
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
 |---|---|---|---|---|---|---|---|
-| [ ] ⏳ Pending | **MVP-15-001** | `GET` | `/api/v1/community/posts` | List subject discussion posts (Subject forum browse [CHAT01]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-15-002** | `POST` | `/api/v1/community/posts` | Create post / question (Create discussion [CHAT03]) | Student / Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-15-003** | `GET` | `/api/v1/community/posts/{postId}/comments` | List comments (Replies / comments [CHAT04,CHAT05]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-15-004** | `POST` | `/api/v1/community/posts/{postId}/comments` | Add comment / teacher answer (Replies / comments [CHAT04,CHAT05]) | Student / Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-15-005** | `POST` | `/api/v1/community/reports` | Report content (Content reporting [CHAT06]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-15-006** | `PATCH` | `/api/v1/admin/community/content/{contentId}/status` | Hide or remove forum content (Admin moderation [CHAT06]) | Admin | Unassigned | Needs verification |
+| [x] ✅ Done | **MVP-15-001** | `GET` | `/api/v1/community/posts` | List subject discussion posts (Subject forum browse [CHAT01]) | Student / Teacher | DEV_2 | Verified (Community: 17 passed, 0 failed, 0 skipped; SQL tests included.) |
+| [x] ✅ Done | **MVP-15-002** | `POST` | `/api/v1/community/posts` | Create post / question (Create discussion [CHAT03]) | Student / Teacher | DEV_2 | Verified (Community: 17 passed, 0 failed, 0 skipped; SQL tests included.) |
+| [x] ✅ Done | **MVP-15-003** | `GET` | `/api/v1/community/posts/{postId}/comments` | List comments (Replies / comments [CHAT04,CHAT05]) | Authenticated | DEV_2 | Verified (Community: 17 passed, 0 failed, 0 skipped; SQL tests included.) |
+| [x] ✅ Done | **MVP-15-004** | `POST` | `/api/v1/community/posts/{postId}/comments` | Add comment / teacher answer (Replies / comments [CHAT04,CHAT05]) | Student / Teacher | DEV_2 | Verified (Community: 17 passed, 0 failed, 0 skipped; SQL tests included.) |
+| [x] ✅ Done | **MVP-15-005** | `POST` | `/api/v1/community/reports` | Report content (Content reporting [CHAT06]) | Authenticated | DEV_2 | Verified (Community: 17 passed, 0 failed, 0 skipped; SQL tests included.) |
+| [x] ✅ Done | **MVP-15-006** | `PATCH` | `/api/v1/admin/community/content/{contentId}/status` | Hide or remove forum content (Admin moderation [CHAT06]) | Admin | DEV_2 | Verified (Community: 17 passed, 0 failed, 0 skipped; SQL tests included.) |

@@ -202,12 +202,12 @@ UR GURU  •  COMMUNITY,,,,,,,,,,,
 6 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
 ,,,,,,,,,,,
 API ID,Module,Feature Area,API Name,Method,API Endpoint,Short Description,Priority,Assignee,Status,Access / Role,Jira / PR
-MVP-15-001,Community,Subject forum browse [CHAT01],List subject discussion posts,GET,/api/v1/community/posts,Paginate filtered posts by subject.,Must,,To Do,Authenticated,
-MVP-15-002,Community,Create discussion [CHAT03],Create post / question,POST,/api/v1/community/posts,Validate content and apply rate limits.,Must,,To Do,Student / Teacher,
-MVP-15-003,Community,"Replies / comments [CHAT04,CHAT05]",List comments,GET,/api/v1/community/posts/{postId}/comments,Display student replies and verified teacher contributions.,Must,,To Do,Authenticated,
-MVP-15-004,Community,"Replies / comments [CHAT04,CHAT05]",Add comment / teacher answer,POST,/api/v1/community/posts/{postId}/comments,"Authorized reply, moderation and basic rate limit.",Must,,To Do,Student / Teacher,
-MVP-15-005,Community,Content reporting [CHAT06],Report content,POST,/api/v1/community/reports,Create moderation report for post/comment.,Must,,To Do,Authenticated,
-MVP-15-006,Community,Admin moderation [CHAT06],Hide or remove forum content,PATCH,/api/v1/admin/community/content/{contentId}/status,Admin hide/remove and record audit reason.,Must,,To Do,Admin,
+MVP-15-001,Community,Subject forum browse [CHAT01],List subject discussion posts,GET,/api/v1/community/posts,Paginate filtered posts by subject.,Must,DEV_2,Done [✓],Student / Teacher,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-002,Community,Create discussion [CHAT03],Create post / question,POST,/api/v1/community/posts,Validate content and apply rate limits.,Must,DEV_2,Done [✓],Student / Teacher,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-003,Community,"Replies / comments [CHAT04,CHAT05]",List comments,GET,/api/v1/community/posts/{postId}/comments,Display student replies and verified teacher contributions.,Must,DEV_2,Done [✓],Authenticated,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-004,Community,"Replies / comments [CHAT04,CHAT05]",Add comment / teacher answer,POST,/api/v1/community/posts/{postId}/comments,"Authorized reply, moderation and basic rate limit.",Must,DEV_2,Done [✓],Student / Teacher,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-005,Community,Content reporting [CHAT06],Report content,POST,/api/v1/community/reports,Create moderation report for post/comment.,Must,DEV_2,Done [✓],Authenticated,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-006,Community,Admin moderation [CHAT06],Hide or remove forum content,PATCH,/api/v1/admin/community/content/{contentId}/status,Admin hide/remove and record audit reason.,Must,DEV_2,Done [✓],Admin,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
 ALL APIs  |  104 PROPOSED ENDPOINTS,,,,,,,,,,,
 ,,,,,,,,,,,
 Master list matches original tracker columns • source of truth for overall filtering and assignment,,,,,,,,,,,
@@ -311,12 +311,12 @@ MVP-14-001,Support Safety,"Help / complaint / safety [SAFE01,SAFE02,SAFE03]",Sub
 MVP-14-002,Support Safety,"User case tracking [SAFE01,SAFE02]",List my submitted cases,GET,/api/v1/support/me/cases,Owner-only view with sensitive details protected.,Must,,To Do,Authenticated,
 MVP-14-003,Support Safety,Admin case queue [SAFE04],List admin support cases,GET,/api/v1/admin/support/cases,Restricted case queue and escalation priority.,Must,,To Do,Admin,
 MVP-14-004,Support Safety,"Case review / escalation [SAFE04,SAFE07]",Update admin case,PATCH,/api/v1/admin/support/cases/{caseId},Resolve/escalate with audited sensitive decisions.,Must,,To Do,Admin,
-MVP-15-001,Community,Subject forum browse [CHAT01],List subject discussion posts,GET,/api/v1/community/posts,Paginate filtered posts by subject.,Must,,To Do,Authenticated,
-MVP-15-002,Community,Create discussion [CHAT03],Create post / question,POST,/api/v1/community/posts,Validate content and apply rate limits.,Must,,To Do,Student / Teacher,
-MVP-15-003,Community,"Replies / comments [CHAT04,CHAT05]",List comments,GET,/api/v1/community/posts/{postId}/comments,Display student replies and verified teacher contributions.,Must,,To Do,Authenticated,
-MVP-15-004,Community,"Replies / comments [CHAT04,CHAT05]",Add comment / teacher answer,POST,/api/v1/community/posts/{postId}/comments,"Authorized reply, moderation and basic rate limit.",Must,,To Do,Student / Teacher,
-MVP-15-005,Community,Content reporting [CHAT06],Report content,POST,/api/v1/community/reports,Create moderation report for post/comment.,Must,,To Do,Authenticated,
-MVP-15-006,Community,Admin moderation [CHAT06],Hide or remove forum content,PATCH,/api/v1/admin/community/content/{contentId}/status,Admin hide/remove and record audit reason.,Must,,To Do,Admin,
+MVP-15-001,Community,Subject forum browse [CHAT01],List subject discussion posts,GET,/api/v1/community/posts,Paginate filtered posts by subject.,Must,DEV_2,Done [✓],Student / Teacher,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-002,Community,Create discussion [CHAT03],Create post / question,POST,/api/v1/community/posts,Validate content and apply rate limits.,Must,DEV_2,Done [✓],Student / Teacher,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-003,Community,"Replies / comments [CHAT04,CHAT05]",List comments,GET,/api/v1/community/posts/{postId}/comments,Display student replies and verified teacher contributions.,Must,DEV_2,Done [✓],Authenticated,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-004,Community,"Replies / comments [CHAT04,CHAT05]",Add comment / teacher answer,POST,/api/v1/community/posts/{postId}/comments,"Authorized reply, moderation and basic rate limit.",Must,DEV_2,Done [✓],Student / Teacher,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-005,Community,Content reporting [CHAT06],Report content,POST,/api/v1/community/reports,Create moderation report for post/comment.,Must,DEV_2,Done [✓],Authenticated,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-006,Community,Admin moderation [CHAT06],Hide or remove forum content,PATCH,/api/v1/admin/community/content/{contentId}/status,Admin hide/remove and record audit reason.,Must,DEV_2,Done [✓],Admin,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
 DAY-BY-DAY  |  IMPLEMENTATION ORDER,,,,,,,,,,,
 ,,,,,,,,,,,
 Rows sorted Day 1 to Day 7. Look up each API ID in module sheet; Days shown in Day Plan tab.,,,,,,,,,,,
@@ -420,12 +420,12 @@ MVP-14-001,Support Safety,"Help / complaint / safety [SAFE01,SAFE02,SAFE03]",Sub
 MVP-14-002,Support Safety,"User case tracking [SAFE01,SAFE02]",List my submitted cases,GET,/api/v1/support/me/cases,Owner-only view with sensitive details protected.,Must,,To Do,Authenticated,
 MVP-14-003,Support Safety,Admin case queue [SAFE04],List admin support cases,GET,/api/v1/admin/support/cases,Restricted case queue and escalation priority.,Must,,To Do,Admin,
 MVP-14-004,Support Safety,"Case review / escalation [SAFE04,SAFE07]",Update admin case,PATCH,/api/v1/admin/support/cases/{caseId},Resolve/escalate with audited sensitive decisions.,Must,,To Do,Admin,
-MVP-15-001,Community,Subject forum browse [CHAT01],List subject discussion posts,GET,/api/v1/community/posts,Paginate filtered posts by subject.,Must,,To Do,Authenticated,
-MVP-15-002,Community,Create discussion [CHAT03],Create post / question,POST,/api/v1/community/posts,Validate content and apply rate limits.,Must,,To Do,Student / Teacher,
-MVP-15-003,Community,"Replies / comments [CHAT04,CHAT05]",List comments,GET,/api/v1/community/posts/{postId}/comments,Display student replies and verified teacher contributions.,Must,,To Do,Authenticated,
-MVP-15-004,Community,"Replies / comments [CHAT04,CHAT05]",Add comment / teacher answer,POST,/api/v1/community/posts/{postId}/comments,"Authorized reply, moderation and basic rate limit.",Must,,To Do,Student / Teacher,
-MVP-15-005,Community,Content reporting [CHAT06],Report content,POST,/api/v1/community/reports,Create moderation report for post/comment.,Must,,To Do,Authenticated,
-MVP-15-006,Community,Admin moderation [CHAT06],Hide or remove forum content,PATCH,/api/v1/admin/community/content/{contentId}/status,Admin hide/remove and record audit reason.,Must,,To Do,Admin,
+MVP-15-001,Community,Subject forum browse [CHAT01],List subject discussion posts,GET,/api/v1/community/posts,Paginate filtered posts by subject.,Must,DEV_2,Done [✓],Student / Teacher,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-002,Community,Create discussion [CHAT03],Create post / question,POST,/api/v1/community/posts,Validate content and apply rate limits.,Must,DEV_2,Done [✓],Student / Teacher,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-003,Community,"Replies / comments [CHAT04,CHAT05]",List comments,GET,/api/v1/community/posts/{postId}/comments,Display student replies and verified teacher contributions.,Must,DEV_2,Done [✓],Authenticated,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-004,Community,"Replies / comments [CHAT04,CHAT05]",Add comment / teacher answer,POST,/api/v1/community/posts/{postId}/comments,"Authorized reply, moderation and basic rate limit.",Must,DEV_2,Done [✓],Student / Teacher,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-005,Community,Content reporting [CHAT06],Report content,POST,/api/v1/community/reports,Create moderation report for post/comment.,Must,DEV_2,Done [✓],Authenticated,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
+MVP-15-006,Community,Admin moderation [CHAT06],Hide or remove forum content,PATCH,/api/v1/admin/community/content/{contentId}/status,Admin hide/remove and record audit reason.,Must,DEV_2,Done [✓],Admin,"Community: 17 passed, 0 failed, 0 skipped; SQL tests included."
 Day,Core backend goal,Frontend workstream,Proof / demo checkpoint,Blocking risks,API Count
 1,"Auth, roles, teacher NIC, curriculum migrations","Auth, registration, onboarding","Register/login, student curriculum profile","Token delivery, NIC review requirements",18
 2,"Teacher approvals, class offerings, fixed pricing, 20 seats","Teacher browsing, class create, admin review",Approved teacher + published batch searchable,"Pricing decisions, concurrency design",19
