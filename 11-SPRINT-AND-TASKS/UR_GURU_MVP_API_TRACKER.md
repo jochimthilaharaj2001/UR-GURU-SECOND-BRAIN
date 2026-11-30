@@ -118,10 +118,10 @@
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
 |---|---|---|---|---|---|---|---|
-| [ ] ⏳ Pending | **MVP-08-001** | `POST` | `/api/v1/teacher/classes/{classId}/materials` | Upload learning material (File upload and validation [RES01,RES06]) | Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-08-002** | `GET` | `/api/v1/classes/{classId}/materials` | List class materials (Protected list [RES02,RES03]) | Entitled Student / Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-08-003** | `GET` | `/api/v1/materials/{materialId}/download` | Download protected file (Secure delivery [RES02,RES03,RES06]) | Entitled Student / Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-08-004** | `PATCH` | `/api/v1/teacher/materials/{materialId}/status` | Withdraw/archive material (Material withdrawal [RES05]) | Teacher | Unassigned | Needs verification |
+| [ ] Backend implemented; review pending | **MVP-08-001** | `POST` | `/api/v1/teacher/classes/{classId}/materials` | Upload learning material (File upload and validation [RES01,RES06]) | Teacher | Unassigned | 14 Resources tests + 18 regression tests passed; DTO/BRD review pending |
+| [ ] Backend implemented; review pending | **MVP-08-002** | `GET` | `/api/v1/classes/{classId}/materials` | List class materials (Protected list [RES02,RES03]) | Entitled Student / Teacher | Unassigned | 14 Resources tests + 18 regression tests passed; DTO/BRD review pending |
+| [ ] Backend implemented; review pending | **MVP-08-003** | `GET` | `/api/v1/materials/{materialId}/download` | Download protected file (Secure delivery [RES02,RES03,RES06]) | Entitled Student / Teacher | Unassigned | 14 Resources tests + 18 regression tests passed; DTO/BRD review pending |
+| [ ] Backend implemented; review pending | **MVP-08-004** | `PATCH` | `/api/v1/teacher/materials/{materialId}/status` | Withdraw/archive material (Material withdrawal [RES05]) | Teacher | Unassigned | 14 Resources tests + 18 regression tests passed; DTO/BRD review pending |
 #### Module: XACT Source
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |

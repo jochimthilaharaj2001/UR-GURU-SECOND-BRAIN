@@ -53,3 +53,7 @@ When any developer makes a decision affecting another module:
 - **Action Required by Others:** <What do affected devs need to update?>
 ```
 
+
+## Resources implementation handoff — 2026-11-30
+
+Backend APIs MVP-08-001–004 implemented locally; contract approval and frontend integration pending. Upload uses raw application/pdf, not multipart; protected file requests require Bearer authorization even with the five-minute link. 32 integration/regression tests passed. See [Resources handoff](../RESOURCES-2026-11-30.md) for request parameters, evidence and deployment limitations. No external messages were sent.
