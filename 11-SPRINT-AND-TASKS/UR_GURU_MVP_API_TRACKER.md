@@ -1,8 +1,8 @@
 # UR GURU - MVP 104 API Implementation Tracker
 
-**Overall Progress:** 36/104 APIs Completed (34.6%)
+**Overall Progress:** 39/104 APIs Completed (37.5%)
 **Last Updated:** 2026-11-29
-**Primary Backend Dev:** DEV_2 (Identity, Curriculum, Classes & Community Modules Owner)
+**Primary Backend Dev:** DEV_2 (Identity, Curriculum, Classes, Community & Notifications Modules Owner)
 
 ---
 
@@ -20,7 +20,7 @@
 | XACT Source | 4 | 0 | ⚪ Pending (0%) |
 | XACT Exams | 8 | 0 | ⚪ Pending (0%) |
 | XACT Teacher | 6 | 0 | ⚪ Pending (0%) |
-| Notifications | 3 | 0 | ⚪ Pending (0%) |
+| Notifications | 3 | 3 | ✅ Done (100%) |
 | Admin | 12 | 0 | ⚪ Pending (0%) |
 | Support Safety | 4 | 0 | ⚪ Pending (0%) |
 | Community | 6 | 6 | ✅ Done (100%) |
@@ -156,9 +156,9 @@
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
 |---|---|---|---|---|---|---|---|
-| [ ] ⏳ Pending | **MVP-12-001** | `GET` | `/api/v1/notifications` | List my notifications (In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-12-002** | `GET` | `/api/v1/notifications/unread-count` | Get unread count (Unread notification count [NOT07]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-12-003** | `PATCH` | `/api/v1/notifications/{notificationId}/read` | Mark notification read (Notification read status [NOT07]) | Owner | Unassigned | Needs verification |
+| [x] ✅ Done | **MVP-12-001** | `GET` | `/api/v1/notifications` | List my notifications (In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]) | Authenticated | DEV_2 | Notification integration suite verified |
+| [x] ✅ Done | **MVP-12-002** | `GET` | `/api/v1/notifications/unread-count` | Get unread count (Unread notification count [NOT07]) | Authenticated | DEV_2 | Notification integration suite verified |
+| [x] ✅ Done | **MVP-12-003** | `PATCH` | `/api/v1/notifications/{notificationId}/read` | Mark notification read (Notification read status [NOT07]) | Owner | DEV_2 | Notification integration suite verified |
 #### Module: Admin
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |

@@ -168,9 +168,9 @@ UR GURU  •  NOTIFICATIONS,,,,,,,,,,,
 3 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
 ,,,,,,,,,,,
 API ID,Module,Feature Area,API Name,Method,API Endpoint,Short Description,Priority,Assignee,Status,Access / Role,Jira / PR
-MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,,To Do,Authenticated,
-MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,,To Do,Authenticated,
-MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,,To Do,Owner,
+MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
+MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
+MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,DEV_2,Done [✓],Owner,"Notification integration suite verified"
 UR GURU  •  ADMIN,,,,,,,,,,,
 ,,,,,,,,,,,
 12 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
@@ -292,9 +292,9 @@ MVP-11-003,XACT Teacher,Teacher papers [XTA02],View teacher paper,GET,/api/v1/xa
 MVP-11-004,XACT Teacher,Assign to multiple students [XTA05],Assign paper,POST,/api/v1/xact/teacher/papers/{paperId}/assign,"Assign to eligible enrolled student list, prevent duplicates.",Must,,To Do,Teacher,
 MVP-11-005,XACT Teacher,"Student assignments [XTA07,XTA08]",List assigned papers,GET,/api/v1/xact/me/assignments,Authorized assignments; attempt via common exam API.,Must,,To Do,Student,
 MVP-11-006,XACT Teacher,Assignment results [XTA09],Get students assignment results,GET,/api/v1/xact/teacher/assignments/{assignmentId}/results,Teacher sees only assigned students results.,Must,,To Do,Teacher,
-MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,,To Do,Authenticated,
-MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,,To Do,Authenticated,
-MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,,To Do,Owner,
+MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
+MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
+MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,DEV_2,Done [✓],Owner,"Notification integration suite verified"
 MVP-13-001,Admin,"Teacher review [TCH02,ADM02]",List pending teacher verifications,GET,/api/v1/admin/teachers/pending,Review queue of teacher-only NIC and credentials.,Must,,To Do,Admin,
 MVP-13-002,Admin,"Teacher review [TCH02,ADM02]",Get teacher verification evidence,GET,/api/v1/admin/teachers/{teacherId}/verification,Restricted teacher verification documents.,Must,,To Do,Admin,
 MVP-13-003,Admin,"Teacher review [TCH02,ADM02]",Approve or reject teacher,POST,/api/v1/admin/teachers/{teacherId}/decision,Record approval decision and audit log.,Must,,To Do,Admin,
@@ -410,9 +410,9 @@ MVP-11-003,XACT Teacher,Teacher papers [XTA02],View teacher paper,GET,/api/v1/xa
 MVP-11-004,XACT Teacher,Assign to multiple students [XTA05],Assign paper,POST,/api/v1/xact/teacher/papers/{paperId}/assign,"Assign to eligible enrolled student list, prevent duplicates.",Must,,To Do,Teacher,
 MVP-11-005,XACT Teacher,"Student assignments [XTA07,XTA08]",List assigned papers,GET,/api/v1/xact/me/assignments,Authorized assignments; attempt via common exam API.,Must,,To Do,Student,
 MVP-11-006,XACT Teacher,Assignment results [XTA09],Get students assignment results,GET,/api/v1/xact/teacher/assignments/{assignmentId}/results,Teacher sees only assigned students results.,Must,,To Do,Teacher,
-MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,,To Do,Authenticated,
-MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,,To Do,Authenticated,
-MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,,To Do,Owner,
+MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
+MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
+MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,DEV_2,Done [✓],Owner,"Notification integration suite verified"
 MVP-13-009,Admin,"Refund approval (manual) [PAY07,ADM08]",Approve/reject refund,POST,/api/v1/admin/refunds/{refundId}/decision,Manual review and decision audit.,Must,,To Do,Admin,
 MVP-13-010,Admin,"Refund processing (manual) [PAY07,ADM08]",Record completed refund,POST,/api/v1/admin/refunds/{refundId}/record-completion,"Record external refund reference, amount, date.",Must,,To Do,Admin,
 MVP-13-011,Admin,"Payout processing (manual) [PAY09,ADM08]",Record manual teacher payout,POST,/api/v1/admin/payouts,"Create manual payout instruction/record, no bank API.",Must,,To Do,Admin,
