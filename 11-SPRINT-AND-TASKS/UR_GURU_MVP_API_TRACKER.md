@@ -1,8 +1,8 @@
 # UR GURU - MVP 104 API Implementation Tracker
 
-**Overall Progress:** 54/104 APIs Completed (51.9%)
+**Overall Progress:** 58/104 APIs Completed (55.8%)
 **Last Updated:** 2026-11-30
-**Primary Backend Devs:** DEV_1 (Discovery, Demo Videos), DEV_2 (Identity, Curriculum, Classes, Resources, Support Safety, Community & Notifications Modules Owner)
+**Primary Backend Devs:** DEV_1 (Discovery, Demo Videos), DEV_2 (Identity, Curriculum, Classes, Resources, XACT Source, Support Safety, Community & Notifications Modules Owner)
 
 ---
 
@@ -17,7 +17,7 @@
 | Live Classes | 7 | 0 | ⚪ Pending (0%) |
 | Payments | 13 | 0 | ⚪ Pending (0%) |
 | Resources | 4 | 4 | ✅ Done (100%) |
-| XACT Source | 4 | 0 | ⚪ Pending (0%) |
+| XACT Source | 4 | 4 | ✅ Done (100%) |
 | XACT Exams | 8 | 0 | ⚪ Pending (0%) |
 | XACT Teacher | 6 | 0 | ⚪ Pending (0%) |
 | Notifications | 3 | 3 | ✅ Done (100%) |
@@ -126,10 +126,10 @@
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
 |---|---|---|---|---|---|---|---|
-| [ ] ⏳ Pending | **MVP-09-001** | `GET` | `/api/v1/xact/catalog/papers` | List external past papers (Exam Munnodi catalogue [XQB01,XQB02]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-09-002** | `GET` | `/api/v1/xact/catalog/topics` | List source topics (Exam Munnodi topics [XQB02]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-09-003** | `GET` | `/api/v1/xact/catalog/questions` | Get eligible question previews (Question + answer adapter [XQB05,XQB06,XQB07]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-09-004** | `GET` | `/api/v1/xact/catalog/status` | Check source connectivity (External source health [XQB01,XQB10]) | Admin | Unassigned | Needs verification |
+| [x] ✅ Done | **MVP-09-001** | `GET` | `/api/v1/xact/catalog/papers` | List external past papers (Exam Munnodi catalogue [XQB01,XQB02]) | Authenticated | DEV_2 | Verified (5 XactSourceTests + 28 regression passed) |
+| [x] ✅ Done | **MVP-09-002** | `GET` | `/api/v1/xact/catalog/topics` | List source topics (Exam Munnodi topics [XQB02]) | Authenticated | DEV_2 | Verified (5 XactSourceTests + 28 regression passed) |
+| [x] ✅ Done | **MVP-09-003** | `GET` | `/api/v1/xact/catalog/questions` | Get eligible question previews (Question + answer adapter [XQB05,XQB06,XQB07]) | Authenticated | DEV_2 | Verified (5 XactSourceTests + 28 regression passed) |
+| [x] ✅ Done | **MVP-09-004** | `GET` | `/api/v1/xact/catalog/status` | Check source connectivity (External source health [XQB01,XQB10]) | Admin | DEV_2 | Verified (5 XactSourceTests + 28 regression passed) |
 #### Module: XACT Exams
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
