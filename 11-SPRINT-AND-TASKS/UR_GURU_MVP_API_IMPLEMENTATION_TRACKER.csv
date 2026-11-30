@@ -62,9 +62,9 @@ UR GURU  •  DISCOVERY,,,,,,,,,,,
 3 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
 ,,,,,,,,,,,
 API ID,Module,Feature Area,API Name,Method,API Endpoint,Short Description,Priority,Assignee,Status,Access / Role,Jira / PR
-MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject, medium, fee, schedule, demo filters.",Must,,To Do,Public,
-MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,,To Do,Public,
-MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,,To Do,Public,
+MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject,medium,fee,schedule,demo filters.",Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
+MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
+MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
 UR GURU  •  CLASSES,,,,,,,,,,,
 ,,,,,,,,,,,
 12 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
@@ -87,10 +87,10 @@ UR GURU  •  DEMO VIDEOS,,,,,,,,,,,
 4 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
 ,,,,,,,,,,,
 API ID,Module,Feature Area,API Name,Method,API Endpoint,Short Description,Priority,Assignee,Status,Access / Role,Jira / PR
-MVP-05-001,Demo Videos,"Demo upload [DEM01,DEM02]",Create demo upload,POST,/api/v1/teacher/classes/{classId}/demos,Initiate private video upload; size/type/security validation.,Must,,To Do,Teacher,
-MVP-05-002,Demo Videos,"Demo upload [DEM01,DEM02]",Complete demo upload,POST,/api/v1/teacher/demos/{demoId}/complete-upload,Confirm provider asset ready and pending review.,Must,,To Do,Teacher,
-MVP-05-003,Demo Videos,"Approved demo discovery [DEM04,DEM06]",List approved demos,GET,/api/v1/classes/{classId}/demos,Public approved demos; optional to watch before enrolling.,Must,,To Do,Public,
-MVP-05-004,Demo Videos,Free demo playback [DEM05],Get free demo playback,GET,/api/v1/demos/{demoId}/playback,Short-lived provider playback reference; approved only.,Must,,To Do,Public,
+MVP-05-001,Demo Videos,"Demo upload [DEM01,DEM02]",Create demo upload,POST,/api/v1/teacher/classes/{classId}/demos,Initiate private video upload; size/type/security validation.,Must,DEV_1,Done [✓],Teacher,Commit #8ddb846 (DemoVideoTests)
+MVP-05-002,Demo Videos,"Demo upload [DEM01,DEM02]",Complete demo upload,POST,/api/v1/teacher/demos/{demoId}/complete-upload,Confirm provider asset ready and pending review.,Must,DEV_1,Done [✓],Teacher,Commit #8ddb846 (DemoVideoTests)
+MVP-05-003,Demo Videos,"Approved demo discovery [DEM04,DEM06]",List approved demos,GET,/api/v1/classes/{classId}/demos,Public approved demos; optional to watch before enrolling.,Must,DEV_1,Done [✓],Public,Commit #8ddb846 (DemoVideoTests)
+MVP-05-004,Demo Videos,Free demo playback [DEM05],Get free demo playback,GET,/api/v1/demos/{demoId}/playback,Short-lived provider playback reference; approved only.,Must,DEV_1,Done [✓],Public,Commit #8ddb846 (DemoVideoTests)
 UR GURU  •  LIVE CLASSES,,,,,,,,,,,
 ,,,,,,,,,,,
 7 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
@@ -126,10 +126,10 @@ UR GURU  •  RESOURCES,,,,,,,,,,,
 4 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
 ,,,,,,,,,,,
 API ID,Module,Feature Area,API Name,Method,API Endpoint,Short Description,Priority,Assignee,Status,Access / Role,Jira / PR
-MVP-08-001,Resources,"File upload and validation [RES01,RES06]",Upload learning material,POST,/api/v1/teacher/classes/{classId}/materials,Private file with file-type/size checks; MVP prioritizes PDF.,Must,,Backend implemented; review pending,Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
-MVP-08-002,Resources,"Protected list [RES02,RES03]",List class materials,GET,/api/v1/classes/{classId}/materials,Check batch entitlement before showing protected resources.,Must,,Backend implemented; review pending,Entitled Student / Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
-MVP-08-003,Resources,"Secure delivery [RES02,RES03,RES06]",Download protected file,GET,/api/v1/materials/{materialId}/download,Authorization before time-limited download.,Must,,Backend implemented; review pending,Entitled Student / Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
-MVP-08-004,Resources,Material withdrawal [RES05],Withdraw/archive material,PATCH,/api/v1/teacher/materials/{materialId}/status,Unpublish/withdraw inaccessible document; preserve metadata.,Must,,Backend implemented; review pending,Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
+MVP-08-001,Resources,"File upload and validation [RES01,RES06]",Upload learning material,POST,/api/v1/teacher/classes/{classId}/materials,Private file with file-type/size checks; MVP prioritizes PDF.,Must,DEV_2,Done [✓],Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
+MVP-08-002,Resources,"Protected list [RES02,RES03]",List class materials,GET,/api/v1/classes/{classId}/materials,Check batch entitlement before showing protected resources.,Must,DEV_2,Done [✓],Entitled Student / Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
+MVP-08-003,Resources,"Secure delivery [RES02,RES03,RES06]",Download protected file,GET,/api/v1/materials/{materialId}/download,Authorization before time-limited download.,Must,DEV_2,Done [✓],Entitled Student / Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
+MVP-08-004,Resources,Material withdrawal [RES05],Withdraw/archive material,PATCH,/api/v1/teacher/materials/{materialId}/status,Unpublish/withdraw inaccessible document; preserve metadata.,Must,DEV_2,Done [✓],Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
 UR GURU  •  XACT SOURCE,,,,,,,,,,,
 ,,,,,,,,,,,
 4 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
@@ -168,9 +168,9 @@ UR GURU  •  NOTIFICATIONS,,,,,,,,,,,
 3 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
 ,,,,,,,,,,,
 API ID,Module,Feature Area,API Name,Method,API Endpoint,Short Description,Priority,Assignee,Status,Access / Role,Jira / PR
-MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
-MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
-MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,DEV_2,Done [✓],Owner,"Notification integration suite verified"
+MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,DEV_2,Done [✓],Authenticated,Notification integration suite verified
+MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,DEV_2,Done [✓],Authenticated,Notification integration suite verified
+MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,DEV_2,Done [✓],Owner,Notification integration suite verified
 UR GURU  •  ADMIN,,,,,,,,,,,
 ,,,,,,,,,,,
 12 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
@@ -231,9 +231,9 @@ MVP-02-002,Curriculum,"Streams and subject eligibility [CUR02,CUR03,CUR04,CUR07]
 MVP-02-003,Curriculum,Syllabus and topics [CUR06],List syllabus versions,GET,/api/v1/curriculum/syllabuses,Return available syllabus versions.,Must,DEV_2,Done [✓],Authenticated,PR #curriculum (123 Tests)
 MVP-02-004,Curriculum,Syllabus and topics [CUR06],List syllabus topics,GET,/api/v1/curriculum/topics,Filter topics by subject and syllabus version.,Must,DEV_2,Done [✓],Authenticated,PR #curriculum (123 Tests)
 MVP-02-005,Curriculum,"Academic profile selection [CUR01,CUR04,CUR05,CUR07]",Save student academic profile,PUT,/api/v1/students/me/academic-profile,"Validate grade, stream, medium, at least one eligible subject.",Must,DEV_2,Done [✓],Student,PR #curriculum (123 Tests)
-MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject, medium, fee, schedule, demo filters.",Must,,To Do,Public,
-MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,,To Do,Public,
-MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,,To Do,Public,
+MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject,medium,fee,schedule,demo filters.",Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
+MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
+MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
 MVP-04-001,Classes,Class offerings [CLS01],Create class offering,POST,/api/v1/teacher/classes,Create class without teacher-controlled rate.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-001 (140 Tests)
 MVP-04-002,Classes,Class offerings [CLS01],List my class offerings,GET,/api/v1/teacher/classes,Teacher owned class list and statuses.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-002 (155 Tests)
 MVP-04-003,Classes,Class offerings [CLS01],Edit my class offering,PATCH,/api/v1/teacher/classes/{classId},Update allowed class fields; cannot override price.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-003 (190 Tests)
@@ -246,10 +246,10 @@ MVP-04-009,Classes,"Batch selection + seats [CLS04,CLS05]",Get batch and calcula
 MVP-04-010,Classes,"Enrollment access [CLS06,CLS07,CLS10]",List my enrollments,GET,/api/v1/students/me/enrollments,Return paid verified active entitlements; permission checks reused.,Must,DEV_2,Done [✓],Student,Verified (261 Tests)
 MVP-04-011,Classes,Batch roster [CLS08],List students in my batch,GET,/api/v1/teacher/batches/{batchId}/students,Owner teacher only; respect student data privacy.,Must,DEV_2,Done [✓],Teacher,Verified (277 Tests)
 MVP-04-012,Classes,Cancel or reschedule class [CLS09],Reschedule batch,POST,/api/v1/teacher/batches/{batchId}/reschedule,Record schedule change; notify and handle paid-hour obligations.,Must,DEV_2,Done [✓],Teacher,Verified (294 Tests)
-MVP-05-001,Demo Videos,"Demo upload [DEM01,DEM02]",Create demo upload,POST,/api/v1/teacher/classes/{classId}/demos,Initiate private video upload; size/type/security validation.,Must,,To Do,Teacher,
-MVP-05-002,Demo Videos,"Demo upload [DEM01,DEM02]",Complete demo upload,POST,/api/v1/teacher/demos/{demoId}/complete-upload,Confirm provider asset ready and pending review.,Must,,To Do,Teacher,
-MVP-05-003,Demo Videos,"Approved demo discovery [DEM04,DEM06]",List approved demos,GET,/api/v1/classes/{classId}/demos,Public approved demos; optional to watch before enrolling.,Must,,To Do,Public,
-MVP-05-004,Demo Videos,Free demo playback [DEM05],Get free demo playback,GET,/api/v1/demos/{demoId}/playback,Short-lived provider playback reference; approved only.,Must,,To Do,Public,
+MVP-05-001,Demo Videos,"Demo upload [DEM01,DEM02]",Create demo upload,POST,/api/v1/teacher/classes/{classId}/demos,Initiate private video upload; size/type/security validation.,Must,DEV_1,Done [✓],Teacher,Commit #8ddb846 (DemoVideoTests)
+MVP-05-002,Demo Videos,"Demo upload [DEM01,DEM02]",Complete demo upload,POST,/api/v1/teacher/demos/{demoId}/complete-upload,Confirm provider asset ready and pending review.,Must,DEV_1,Done [✓],Teacher,Commit #8ddb846 (DemoVideoTests)
+MVP-05-003,Demo Videos,"Approved demo discovery [DEM04,DEM06]",List approved demos,GET,/api/v1/classes/{classId}/demos,Public approved demos; optional to watch before enrolling.,Must,DEV_1,Done [✓],Public,Commit #8ddb846 (DemoVideoTests)
+MVP-05-004,Demo Videos,Free demo playback [DEM05],Get free demo playback,GET,/api/v1/demos/{demoId}/playback,Short-lived provider playback reference; approved only.,Must,DEV_1,Done [✓],Public,Commit #8ddb846 (DemoVideoTests)
 MVP-06-001,Live Classes,Session scheduling [LIVE01],Schedule live class,POST,/api/v1/teacher/batches/{batchId}/sessions,Teacher schedules live session under owned batch.,Must,,To Do,Teacher,
 MVP-06-002,Live Classes,Session scheduling [LIVE01],List batch sessions,GET,/api/v1/batches/{batchId}/sessions,Return scheduled sessions for authorized users.,Must,,To Do,Entitled Student / Teacher,
 MVP-06-003,Live Classes,Session changes [LIVE07],Update / reschedule session,PATCH,/api/v1/teacher/sessions/{sessionId},Reschedule live session with change record.,Must,,To Do,Teacher,
@@ -270,10 +270,10 @@ MVP-07-010,Payments,Teacher earnings [PAY08],My earnings summary,GET,/api/v1/tea
 MVP-07-011,Payments,Manual payouts [PAY09],My payout history,GET,/api/v1/teacher/me/payouts,Manual payout status and bank reference history.,Must,,To Do,Teacher,
 MVP-07-012,Payments,"Financial oversight [PAY10,ADM08]",Admin finance summary,GET,/api/v1/admin/finance/summary,"Payments, refunds, earned commission, payout totals.",Must,,To Do,Admin,
 MVP-07-013,Payments,Ledger / reconciliation [PAY10],View financial ledger,GET,/api/v1/admin/finance/ledger,Read immutable financial postings; manual reconciliation basis.,Must,,To Do,Admin,
-MVP-08-001,Resources,"File upload and validation [RES01,RES06]",Upload learning material,POST,/api/v1/teacher/classes/{classId}/materials,Private file with file-type/size checks; MVP prioritizes PDF.,Must,,Backend implemented; review pending,Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
-MVP-08-002,Resources,"Protected list [RES02,RES03]",List class materials,GET,/api/v1/classes/{classId}/materials,Check batch entitlement before showing protected resources.,Must,,Backend implemented; review pending,Entitled Student / Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
-MVP-08-003,Resources,"Secure delivery [RES02,RES03,RES06]",Download protected file,GET,/api/v1/materials/{materialId}/download,Authorization before time-limited download.,Must,,Backend implemented; review pending,Entitled Student / Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
-MVP-08-004,Resources,Material withdrawal [RES05],Withdraw/archive material,PATCH,/api/v1/teacher/materials/{materialId}/status,Unpublish/withdraw inaccessible document; preserve metadata.,Must,,Backend implemented; review pending,Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
+MVP-08-001,Resources,"File upload and validation [RES01,RES06]",Upload learning material,POST,/api/v1/teacher/classes/{classId}/materials,Private file with file-type/size checks; MVP prioritizes PDF.,Must,DEV_2,Done [✓],Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
+MVP-08-002,Resources,"Protected list [RES02,RES03]",List class materials,GET,/api/v1/classes/{classId}/materials,Check batch entitlement before showing protected resources.,Must,DEV_2,Done [✓],Entitled Student / Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
+MVP-08-003,Resources,"Secure delivery [RES02,RES03,RES06]",Download protected file,GET,/api/v1/materials/{materialId}/download,Authorization before time-limited download.,Must,DEV_2,Done [✓],Entitled Student / Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
+MVP-08-004,Resources,Material withdrawal [RES05],Withdraw/archive material,PATCH,/api/v1/teacher/materials/{materialId}/status,Unpublish/withdraw inaccessible document; preserve metadata.,Must,DEV_2,Done [✓],Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
 MVP-09-001,XACT Source,"Exam Munnodi catalogue [XQB01,XQB02]",List external past papers,GET,/api/v1/xact/catalog/papers,Browse last-five-year papers sourced from Exam Munnodi.,Must,,To Do,Authenticated,
 MVP-09-002,XACT Source,Exam Munnodi topics [XQB02],List source topics,GET,/api/v1/xact/catalog/topics,Expose provided subject/year/topic metadata.,Must,,To Do,Authenticated,
 MVP-09-003,XACT Source,"Question + answer adapter [XQB05,XQB06,XQB07]",Get eligible question previews,GET,/api/v1/xact/catalog/questions,Normalize external questions; never leak answer keys pre-submit.,Must,,To Do,Authenticated,
@@ -292,9 +292,9 @@ MVP-11-003,XACT Teacher,Teacher papers [XTA02],View teacher paper,GET,/api/v1/xa
 MVP-11-004,XACT Teacher,Assign to multiple students [XTA05],Assign paper,POST,/api/v1/xact/teacher/papers/{paperId}/assign,"Assign to eligible enrolled student list, prevent duplicates.",Must,,To Do,Teacher,
 MVP-11-005,XACT Teacher,"Student assignments [XTA07,XTA08]",List assigned papers,GET,/api/v1/xact/me/assignments,Authorized assignments; attempt via common exam API.,Must,,To Do,Student,
 MVP-11-006,XACT Teacher,Assignment results [XTA09],Get students assignment results,GET,/api/v1/xact/teacher/assignments/{assignmentId}/results,Teacher sees only assigned students results.,Must,,To Do,Teacher,
-MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
-MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
-MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,DEV_2,Done [✓],Owner,"Notification integration suite verified"
+MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,DEV_2,Done [✓],Authenticated,Notification integration suite verified
+MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,DEV_2,Done [✓],Authenticated,Notification integration suite verified
+MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,DEV_2,Done [✓],Owner,Notification integration suite verified
 MVP-13-001,Admin,"Teacher review [TCH02,ADM02]",List pending teacher verifications,GET,/api/v1/admin/teachers/pending,Review queue of teacher-only NIC and credentials.,Must,,To Do,Admin,
 MVP-13-002,Admin,"Teacher review [TCH02,ADM02]",Get teacher verification evidence,GET,/api/v1/admin/teachers/{teacherId}/verification,Restricted teacher verification documents.,Must,,To Do,Admin,
 MVP-13-003,Admin,"Teacher review [TCH02,ADM02]",Approve or reject teacher,POST,/api/v1/admin/teachers/{teacherId}/decision,Record approval decision and audit log.,Must,,To Do,Admin,
@@ -340,9 +340,9 @@ MVP-02-002,Curriculum,"Streams and subject eligibility [CUR02,CUR03,CUR04,CUR07]
 MVP-02-003,Curriculum,Syllabus and topics [CUR06],List syllabus versions,GET,/api/v1/curriculum/syllabuses,Return available syllabus versions.,Must,DEV_2,Done [✓],Authenticated,PR #curriculum (123 Tests)
 MVP-02-004,Curriculum,Syllabus and topics [CUR06],List syllabus topics,GET,/api/v1/curriculum/topics,Filter topics by subject and syllabus version.,Must,DEV_2,Done [✓],Authenticated,PR #curriculum (123 Tests)
 MVP-02-005,Curriculum,"Academic profile selection [CUR01,CUR04,CUR05,CUR07]",Save student academic profile,PUT,/api/v1/students/me/academic-profile,"Validate grade, stream, medium, at least one eligible subject.",Must,DEV_2,Done [✓],Student,PR #curriculum (123 Tests)
-MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject, medium, fee, schedule, demo filters.",Must,,To Do,Public,
-MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,,To Do,Public,
-MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,,To Do,Public,
+MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject,medium,fee,schedule,demo filters.",Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
+MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
+MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
 MVP-04-001,Classes,Class offerings [CLS01],Create class offering,POST,/api/v1/teacher/classes,Create class without teacher-controlled rate.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-001 (140 Tests)
 MVP-04-002,Classes,Class offerings [CLS01],List my class offerings,GET,/api/v1/teacher/classes,Teacher owned class list and statuses.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-002 (155 Tests)
 MVP-04-003,Classes,Class offerings [CLS01],Edit my class offering,PATCH,/api/v1/teacher/classes/{classId},Update allowed class fields; cannot override price.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-003 (190 Tests)
@@ -369,10 +369,10 @@ MVP-07-005,Payments,Payment status [PAY04],Get payment status,GET,/api/v1/paymen
 MVP-07-006,Payments,Payment history [PAY06],My payment history,GET,/api/v1/students/me/payments,List student order/payment history.,Must,,To Do,Student,
 MVP-07-007,Payments,Payment history [PAY06],View payment receipt,GET,/api/v1/payments/{paymentId}/receipt,Basic transaction receipt; no PDF generation required.,Must,,To Do,Owner / Admin,
 MVP-04-012,Classes,Cancel or reschedule class [CLS09],Reschedule batch,POST,/api/v1/teacher/batches/{batchId}/reschedule,Record schedule change; notify and handle paid-hour obligations.,Must,DEV_2,Done [✓],Teacher,Verified (294 Tests)
-MVP-05-001,Demo Videos,"Demo upload [DEM01,DEM02]",Create demo upload,POST,/api/v1/teacher/classes/{classId}/demos,Initiate private video upload; size/type/security validation.,Must,,To Do,Teacher,
-MVP-05-002,Demo Videos,"Demo upload [DEM01,DEM02]",Complete demo upload,POST,/api/v1/teacher/demos/{demoId}/complete-upload,Confirm provider asset ready and pending review.,Must,,To Do,Teacher,
-MVP-05-003,Demo Videos,"Approved demo discovery [DEM04,DEM06]",List approved demos,GET,/api/v1/classes/{classId}/demos,Public approved demos; optional to watch before enrolling.,Must,,To Do,Public,
-MVP-05-004,Demo Videos,Free demo playback [DEM05],Get free demo playback,GET,/api/v1/demos/{demoId}/playback,Short-lived provider playback reference; approved only.,Must,,To Do,Public,
+MVP-05-001,Demo Videos,"Demo upload [DEM01,DEM02]",Create demo upload,POST,/api/v1/teacher/classes/{classId}/demos,Initiate private video upload; size/type/security validation.,Must,DEV_1,Done [✓],Teacher,Commit #8ddb846 (DemoVideoTests)
+MVP-05-002,Demo Videos,"Demo upload [DEM01,DEM02]",Complete demo upload,POST,/api/v1/teacher/demos/{demoId}/complete-upload,Confirm provider asset ready and pending review.,Must,DEV_1,Done [✓],Teacher,Commit #8ddb846 (DemoVideoTests)
+MVP-05-003,Demo Videos,"Approved demo discovery [DEM04,DEM06]",List approved demos,GET,/api/v1/classes/{classId}/demos,Public approved demos; optional to watch before enrolling.,Must,DEV_1,Done [✓],Public,Commit #8ddb846 (DemoVideoTests)
+MVP-05-004,Demo Videos,Free demo playback [DEM05],Get free demo playback,GET,/api/v1/demos/{demoId}/playback,Short-lived provider playback reference; approved only.,Must,DEV_1,Done [✓],Public,Commit #8ddb846 (DemoVideoTests)
 MVP-06-001,Live Classes,Session scheduling [LIVE01],Schedule live class,POST,/api/v1/teacher/batches/{batchId}/sessions,Teacher schedules live session under owned batch.,Must,,To Do,Teacher,
 MVP-06-002,Live Classes,Session scheduling [LIVE01],List batch sessions,GET,/api/v1/batches/{batchId}/sessions,Return scheduled sessions for authorized users.,Must,,To Do,Entitled Student / Teacher,
 MVP-06-003,Live Classes,Session changes [LIVE07],Update / reschedule session,PATCH,/api/v1/teacher/sessions/{sessionId},Reschedule live session with change record.,Must,,To Do,Teacher,
@@ -380,10 +380,10 @@ MVP-06-004,Live Classes,Session changes [LIVE07],Cancel session,POST,/api/v1/tea
 MVP-06-005,Live Classes,"Secure live access [LIVE02,LIVE03,LIVE04,LIVE05]",Issue secure live join credentials,POST,/api/v1/sessions/{sessionId}/join,"Enforce entitlement, schedule window and role-specific token.",Must,,To Do,Teacher / Entitled Student,
 MVP-06-006,Live Classes,Attendance [LIVE06],Receive authenticated provider events,POST,/api/v1/live/provider/events,Verify webhook and record idempotent join/leave.,Must,,To Do,Provider Webhook,
 MVP-06-007,Live Classes,Attendance [LIVE06],Get teacher attendance,GET,/api/v1/teacher/sessions/{sessionId}/attendance,Teacher sees authorized session attendance.,Must,,To Do,Teacher,
-MVP-08-001,Resources,"File upload and validation [RES01,RES06]",Upload learning material,POST,/api/v1/teacher/classes/{classId}/materials,Private file with file-type/size checks; MVP prioritizes PDF.,Must,,Backend implemented; review pending,Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
-MVP-08-002,Resources,"Protected list [RES02,RES03]",List class materials,GET,/api/v1/classes/{classId}/materials,Check batch entitlement before showing protected resources.,Must,,Backend implemented; review pending,Entitled Student / Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
-MVP-08-003,Resources,"Secure delivery [RES02,RES03,RES06]",Download protected file,GET,/api/v1/materials/{materialId}/download,Authorization before time-limited download.,Must,,Backend implemented; review pending,Entitled Student / Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
-MVP-08-004,Resources,Material withdrawal [RES05],Withdraw/archive material,PATCH,/api/v1/teacher/materials/{materialId}/status,Unpublish/withdraw inaccessible document; preserve metadata.,Must,,Backend implemented; review pending,Teacher,32 integration/regression tests passed (14 Resources); local uncommitted backend on jochim; see 19-CHAT-MEMORY/RESOURCES-2026-11-30.md
+MVP-08-001,Resources,"File upload and validation [RES01,RES06]",Upload learning material,POST,/api/v1/teacher/classes/{classId}/materials,Private file with file-type/size checks; MVP prioritizes PDF.,Must,DEV_2,Done [✓],Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
+MVP-08-002,Resources,"Protected list [RES02,RES03]",List class materials,GET,/api/v1/classes/{classId}/materials,Check batch entitlement before showing protected resources.,Must,DEV_2,Done [✓],Entitled Student / Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
+MVP-08-003,Resources,"Secure delivery [RES02,RES03,RES06]",Download protected file,GET,/api/v1/materials/{materialId}/download,Authorization before time-limited download.,Must,DEV_2,Done [✓],Entitled Student / Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
+MVP-08-004,Resources,Material withdrawal [RES05],Withdraw/archive material,PATCH,/api/v1/teacher/materials/{materialId}/status,Unpublish/withdraw inaccessible document; preserve metadata.,Must,DEV_2,Done [✓],Teacher,"Verified (20 Resources + 18 regression passed, SQL verified)"
 MVP-13-006,Admin,"Demo moderation [DEM03,ADM05]",List pending demos,GET,/api/v1/admin/demos/pending,Review uploaded teacher demo assets.,Must,,To Do,Admin,
 MVP-13-007,Admin,"Demo moderation [DEM03,ADM05]",Approve or reject demo,POST,/api/v1/admin/demos/{demoId}/decision,Publish only approved demo assets.,Must,,To Do,Admin,
 MVP-09-001,XACT Source,"Exam Munnodi catalogue [XQB01,XQB02]",List external past papers,GET,/api/v1/xact/catalog/papers,Browse last-five-year papers sourced from Exam Munnodi.,Must,,To Do,Authenticated,
@@ -410,9 +410,9 @@ MVP-11-003,XACT Teacher,Teacher papers [XTA02],View teacher paper,GET,/api/v1/xa
 MVP-11-004,XACT Teacher,Assign to multiple students [XTA05],Assign paper,POST,/api/v1/xact/teacher/papers/{paperId}/assign,"Assign to eligible enrolled student list, prevent duplicates.",Must,,To Do,Teacher,
 MVP-11-005,XACT Teacher,"Student assignments [XTA07,XTA08]",List assigned papers,GET,/api/v1/xact/me/assignments,Authorized assignments; attempt via common exam API.,Must,,To Do,Student,
 MVP-11-006,XACT Teacher,Assignment results [XTA09],Get students assignment results,GET,/api/v1/xact/teacher/assignments/{assignmentId}/results,Teacher sees only assigned students results.,Must,,To Do,Teacher,
-MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
-MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,DEV_2,Done [✓],Authenticated,"Notification integration suite verified"
-MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,DEV_2,Done [✓],Owner,"Notification integration suite verified"
+MVP-12-001,Notifications,"In-app notification feed [NOT01,NOT02,NOT03,NOT04,NOT07]",List my notifications,GET,/api/v1/notifications,"Account, teacher/demo, payment/enrollment and live alerts.",Must,DEV_2,Done [✓],Authenticated,Notification integration suite verified
+MVP-12-002,Notifications,Unread notification count [NOT07],Get unread count,GET,/api/v1/notifications/unread-count,Unread indicator for notification bell.,Must,DEV_2,Done [✓],Authenticated,Notification integration suite verified
+MVP-12-003,Notifications,Notification read status [NOT07],Mark notification read,PATCH,/api/v1/notifications/{notificationId}/read,Only owner can mark read.,Must,DEV_2,Done [✓],Owner,Notification integration suite verified
 MVP-13-009,Admin,"Refund approval (manual) [PAY07,ADM08]",Approve/reject refund,POST,/api/v1/admin/refunds/{refundId}/decision,Manual review and decision audit.,Must,,To Do,Admin,
 MVP-13-010,Admin,"Refund processing (manual) [PAY07,ADM08]",Record completed refund,POST,/api/v1/admin/refunds/{refundId}/record-completion,"Record external refund reference, amount, date.",Must,,To Do,Admin,
 MVP-13-011,Admin,"Payout processing (manual) [PAY09,ADM08]",Record manual teacher payout,POST,/api/v1/admin/payouts,"Create manual payout instruction/record, no bank API.",Must,,To Do,Admin,
@@ -457,7 +457,7 @@ TCH03,Discovery,Proposed API,MVP-03-002,Mapped via listed APIs; one endpoint may
 TCH04,Discovery,Proposed API,MVP-03-001,Mapped via listed APIs; one endpoint may satisfy multiple features.
 TCH05,Discovery,Proposed API,MVP-03-001,Mapped via listed APIs; one endpoint may satisfy multiple features.
 TCH06,Discovery,Proposed API,MVP-03-001,Mapped via listed APIs; one endpoint may satisfy multiple features.
-TCH07,Discovery,Proposed API,"MVP-03-001, MVP-03-002, MVP-03-003, MVP-13-004, MVP-13-005",Mapped via listed APIs; one endpoint may satisfy multiple features.
+TCH07,Discovery,Proposed API,"MVP-03-001,MVP-03-002,MVP-03-003,MVP-13-004,MVP-13-005",Mapped via listed APIs; one endpoint may satisfy multiple features.
 CLS01,Classes,Proposed API,"MVP-04-001, MVP-04-002, MVP-04-003",Mapped via listed APIs; one endpoint may satisfy multiple features.
 CLS02,Classes,Proposed API,"MVP-04-004, MVP-04-005",Mapped via listed APIs; one endpoint may satisfy multiple features.
 CLS03,Classes,Proposed API,"MVP-04-006, MVP-04-007",Mapped via listed APIs; one endpoint may satisfy multiple features.

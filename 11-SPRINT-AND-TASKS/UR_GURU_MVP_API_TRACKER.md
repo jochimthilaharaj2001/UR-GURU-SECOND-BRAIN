@@ -1,8 +1,8 @@
 # UR GURU - MVP 104 API Implementation Tracker
 
-**Overall Progress:** 39/104 APIs Completed (37.5%)
-**Last Updated:** 2026-11-29
-**Primary Backend Dev:** DEV_2 (Identity, Curriculum, Classes, Community & Notifications Modules Owner)
+**Overall Progress:** 54/104 APIs Completed (51.9%)
+**Last Updated:** 2026-11-30
+**Primary Backend Devs:** DEV_1 (Discovery, Demo Videos), DEV_2 (Identity, Curriculum, Classes, Resources, Support Safety, Community & Notifications Modules Owner)
 
 ---
 
@@ -11,18 +11,18 @@
 |---|---|---|---|
 | Identity | 13 | 13 | ✅ Done (100%) |
 | Curriculum | 5 | 5 | ✅ Done (100%) |
-| Discovery | 3 | 0 | ⚪ Pending (0%) |
+| Discovery | 3 | 3 | ✅ Done (100%) |
 | Classes | 12 | 12 | ✅ Done (100%) |
-| Demo Videos | 4 | 0 | ⚪ Pending (0%) |
+| Demo Videos | 4 | 4 | ✅ Done (100%) |
 | Live Classes | 7 | 0 | ⚪ Pending (0%) |
 | Payments | 13 | 0 | ⚪ Pending (0%) |
-| Resources | 4 | 0 | ⚪ Pending (0%) |
+| Resources | 4 | 4 | ✅ Done (100%) |
 | XACT Source | 4 | 0 | ⚪ Pending (0%) |
 | XACT Exams | 8 | 0 | ⚪ Pending (0%) |
 | XACT Teacher | 6 | 0 | ⚪ Pending (0%) |
 | Notifications | 3 | 3 | ✅ Done (100%) |
 | Admin | 12 | 0 | ⚪ Pending (0%) |
-| Support Safety | 4 | 0 | ⚪ Pending (0%) |
+| Support Safety | 4 | 4 | ✅ Done (100%) |
 | Community | 6 | 6 | ✅ Done (100%) |
 
 ---
@@ -59,9 +59,9 @@
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
 |---|---|---|---|---|---|---|---|
-| [ ] ⏳ Pending | **MVP-03-001** | `GET` | `/api/v1/teachers` | Find approved teachers (Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]) | Public | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-03-002** | `GET` | `/api/v1/teachers/{teacherId}` | View approved teacher (Public teacher profile [TCH03,TCH07]) | Public | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-03-003** | `GET` | `/api/v1/teachers/{teacherId}/classes` | View teacher published classes (Teacher class visibility [TCH07]) | Public | Unassigned | Needs verification |
+| [x] ✅ Done | **MVP-03-001** | `GET` | `/api/v1/teachers` | Find approved teachers (Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]) | Public | DEV_1 | Verified (Commit #5b49adc) |
+| [x] ✅ Done | **MVP-03-002** | `GET` | `/api/v1/teachers/{teacherId}` | View approved teacher (Public teacher profile [TCH03,TCH07]) | Public | DEV_1 | Verified (Commit #5b49adc) |
+| [x] ✅ Done | **MVP-03-003** | `GET` | `/api/v1/teachers/{teacherId}/classes` | View teacher published classes (Teacher class visibility [TCH07]) | Public | DEV_1 | Verified (Commit #5b49adc) |
 #### Module: Classes
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
@@ -82,10 +82,10 @@
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
 |---|---|---|---|---|---|---|---|
-| [ ] ⏳ Pending | **MVP-05-001** | `POST` | `/api/v1/teacher/classes/{classId}/demos` | Create demo upload (Demo upload [DEM01,DEM02]) | Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-05-002** | `POST` | `/api/v1/teacher/demos/{demoId}/complete-upload` | Complete demo upload (Demo upload [DEM01,DEM02]) | Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-05-003** | `GET` | `/api/v1/classes/{classId}/demos` | List approved demos (Approved demo discovery [DEM04,DEM06]) | Public | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-05-004** | `GET` | `/api/v1/demos/{demoId}/playback` | Get free demo playback (Free demo playback [DEM05]) | Public | Unassigned | Needs verification |
+| [x] ✅ Done | **MVP-05-001** | `POST` | `/api/v1/teacher/classes/{classId}/demos` | Create demo upload (Demo upload [DEM01,DEM02]) | Teacher | DEV_1 | Verified (Commit #8ddb846) |
+| [x] ✅ Done | **MVP-05-002** | `POST` | `/api/v1/teacher/demos/{demoId}/complete-upload` | Complete demo upload (Demo upload [DEM01,DEM02]) | Teacher | DEV_1 | Verified (Commit #8ddb846) |
+| [x] ✅ Done | **MVP-05-003** | `GET` | `/api/v1/classes/{classId}/demos` | List approved demos (Approved demo discovery [DEM04,DEM06]) | Public | DEV_1 | Verified (Commit #8ddb846) |
+| [x] ✅ Done | **MVP-05-004** | `GET` | `/api/v1/demos/{demoId}/playback` | Get free demo playback (Free demo playback [DEM05]) | Public | DEV_1 | Verified (Commit #8ddb846) |
 #### Module: Live Classes
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
@@ -118,10 +118,10 @@
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
 |---|---|---|---|---|---|---|---|
-| [ ] Backend implemented; review pending | **MVP-08-001** | `POST` | `/api/v1/teacher/classes/{classId}/materials` | Upload learning material (File upload and validation [RES01,RES06]) | Teacher | Unassigned | 14 Resources tests + 18 regression tests passed; DTO/BRD review pending |
-| [ ] Backend implemented; review pending | **MVP-08-002** | `GET` | `/api/v1/classes/{classId}/materials` | List class materials (Protected list [RES02,RES03]) | Entitled Student / Teacher | Unassigned | 14 Resources tests + 18 regression tests passed; DTO/BRD review pending |
-| [ ] Backend implemented; review pending | **MVP-08-003** | `GET` | `/api/v1/materials/{materialId}/download` | Download protected file (Secure delivery [RES02,RES03,RES06]) | Entitled Student / Teacher | Unassigned | 14 Resources tests + 18 regression tests passed; DTO/BRD review pending |
-| [ ] Backend implemented; review pending | **MVP-08-004** | `PATCH` | `/api/v1/teacher/materials/{materialId}/status` | Withdraw/archive material (Material withdrawal [RES05]) | Teacher | Unassigned | 14 Resources tests + 18 regression tests passed; DTO/BRD review pending |
+| [x] ✅ Done | **MVP-08-001** | `POST` | `/api/v1/teacher/classes/{classId}/materials` | Upload learning material (File upload and validation [RES01,RES06]) | Teacher | DEV_2 | Verified (20 Resources + 18 regression passed, SQL verified) |
+| [x] ✅ Done | **MVP-08-002** | `GET` | `/api/v1/classes/{classId}/materials` | List class materials (Protected list [RES02,RES03]) | Entitled Student / Teacher | DEV_2 | Verified (20 Resources + 18 regression passed, SQL verified) |
+| [x] ✅ Done | **MVP-08-003** | `GET` | `/api/v1/materials/{materialId}/download` | Download protected file (Secure delivery [RES02,RES03,RES06]) | Entitled Student / Teacher | DEV_2 | Verified (20 Resources + 18 regression passed, SQL verified) |
+| [x] ✅ Done | **MVP-08-004** | `PATCH` | `/api/v1/teacher/materials/{materialId}/status` | Withdraw/archive material (Material withdrawal [RES05]) | Teacher | DEV_2 | Verified (20 Resources + 18 regression passed, SQL verified) |
 #### Module: XACT Source
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
@@ -179,10 +179,10 @@
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
 |---|---|---|---|---|---|---|---|
-| [ ] ⏳ Pending | **MVP-14-001** | `POST` | `/api/v1/support/cases` | Submit support or safeguarding case (Help / complaint / safety [SAFE01,SAFE02,SAFE03]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-14-002** | `GET` | `/api/v1/support/me/cases` | List my submitted cases (User case tracking [SAFE01,SAFE02]) | Authenticated | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-14-003** | `GET` | `/api/v1/admin/support/cases` | List admin support cases (Admin case queue [SAFE04]) | Admin | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-14-004** | `PATCH` | `/api/v1/admin/support/cases/{caseId}` | Update admin case (Case review / escalation [SAFE04,SAFE07]) | Admin | Unassigned | Needs verification |
+| [x] ✅ Done | **MVP-14-001** | `POST` | `/api/v1/support/cases` | Submit support or safeguarding case (Help / complaint / safety [SAFE01,SAFE02,SAFE03]) | Authenticated | Unassigned | Verified: Support flow + OpenAPI 4/4 passed; EF InMemory; SQL verification pending |
+| [x] ✅ Done | **MVP-14-002** | `GET` | `/api/v1/support/me/cases` | List my submitted cases (User case tracking [SAFE01,SAFE02]) | Authenticated | Unassigned | Verified: Support flow + OpenAPI 4/4 passed; EF InMemory; SQL verification pending |
+| [x] ✅ Done | **MVP-14-003** | `GET` | `/api/v1/admin/support/cases` | List admin support cases (Admin case queue [SAFE04]) | Admin | Unassigned | Verified: Support flow + OpenAPI 4/4 passed; EF InMemory; SQL verification pending |
+| [x] ✅ Done | **MVP-14-004** | `PATCH` | `/api/v1/admin/support/cases/{caseId}` | Update admin case (Case review / escalation [SAFE04,SAFE07]) | Admin | Unassigned | Verified: Support flow + OpenAPI 4/4 passed; EF InMemory; SQL verification pending |
 #### Module: Community
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
