@@ -1,4 +1,4 @@
-> **SUPERSEDED — 23 Nov 2026:** Historical 292-API proposal; current 104-API 3-backend/3-frontend paired allocation is in `DEVELOPMENT_TEAM_104_API_PAIR_PLAN.md` and companion Excel.
+> **SUPERSEDED — 23 Nov 2026:** Historical 292-API proposal; current 2-backend/4-frontend team responsibilities are in `CURRENT-6-DEVELOPER-EXECUTION-PLAN.md`.
 
 # Proposed 6-developer module split — review before assigning
 

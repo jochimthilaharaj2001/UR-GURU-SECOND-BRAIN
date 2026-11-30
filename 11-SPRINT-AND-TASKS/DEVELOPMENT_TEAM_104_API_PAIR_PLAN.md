@@ -1,10 +1,10 @@
-> **SUPERSEDED — HISTORICAL PLAN ONLY (2026-11-23).** The 3-backend/3-frontend pair allocation below is no longer active. Use `CURRENT-6-DEVELOPER-EXECUTION-PLAN.md` and `../07-DEVELOPMENT-PLANNING/TEAM-RESPONSIBILITIES-v2.md`. The companion XLSX is retained unchanged for traceability and must not be used to assign current owners.
+> **SUPERSEDED — HISTORICAL PLAN ONLY (2026-11-23).** The 3-backend/3-frontend pair allocation below is no longer active. Use `CURRENT-6-DEVELOPER-EXECUTION-PLAN.md` and `../07-DEVELOPMENT-PLANNING/TEAM-RESPONSIBILITIES-v2.md`. The companion XLSX was removed from the working tree and remains available in Git history; it must not be used to assign current owners.
 
 # UR GURU — MVP Development Team & API Ownership Plan
 
 **Status:** Proposed execution baseline (not signed off)  
 **Date:** 2026-11-23  
-**Source of truth:** `UR_GURU_104_API_3_Backend_3_Frontend_Pair_Plan.xlsx`  
+**Historical source:** superseded 3+3 pair-plan workbook (available in Git history)
 **Requirements baseline:** `UR_GURU_Full_Corrected_BRD_v6.2.2.pdf`  
 **Scope:** 104 MVP APIs, 6 developers, Angular frontend + ASP.NET Core backend.
 
@@ -73,6 +73,6 @@ These are **suggested coordination checkpoints**, not validated effort estimates
 
 ## 7. Second Brain usage and change control
 
-**Recommended path:** `12-DEVELOPMENT-PLANNING/DEVELOPMENT_TEAM_104_API_PAIR_PLAN.md` (create folder if missing), or place under the repository's existing development-planning folder. Store the companion workbook alongside it or link to its controlled location.
+**Recommended path:** `12-DEVELOPMENT-PLANNING/DEVELOPMENT_TEAM_104_API_PAIR_PLAN.md` (create folder if missing), or place under the repository's existing development-planning folder. The superseded companion workbook is available in Git history.
 
 The Excel workbook is the **authoritative per-API task assignment**; this Markdown file is the team policy and summary. Do not replace BRD, architecture, API contracts or ERD with this plan. Changes to API IDs, scope, ownership, contracts or schema must be reviewed and logged. Assign named people to Dev 1–6 and confirm approval before calling this plan final.

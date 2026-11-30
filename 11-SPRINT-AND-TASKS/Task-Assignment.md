@@ -1,4 +1,4 @@
-> **SUPERSEDED ASSIGNMENT — 23 Nov 2026:** This is a historical 12-day/older-role allocation. For current proposed 104-API ownership use `DEVELOPMENT_TEAM_104_API_PAIR_PLAN.md` and its companion Excel. Do not implement legacy trial-booking tasks.
+> **SUPERSEDED ASSIGNMENT — 23 Nov 2026:** This is a historical 12-day/older-role allocation. For current team responsibilities use `CURRENT-6-DEVELOPER-EXECUTION-PLAN.md`; agree per-endpoint ownership in the active tracker. Do not implement legacy trial-booking tasks.
 
 # UR GURU — Task Assignment by Developer (6 Members)
 
