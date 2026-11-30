@@ -52,4 +52,5 @@ All logs and updates for this session must strictly go into 19-CHAT-MEMORY\DEV_1
 
 ## 4. My Daily Work Log
 Record daily activities in `WORK-LOG-YYYY-MM-DD.md`.
+For the cumulative record of completed DEV_1 work through 30 November 2026, see [WORK-LOG-2026-11-30.md](WORK-LOG-2026-11-30.md).
 Log any cross-functional decisions immediately into `../SHARED-DECISIONS/CROSS-TEAM-LOG.md`.
