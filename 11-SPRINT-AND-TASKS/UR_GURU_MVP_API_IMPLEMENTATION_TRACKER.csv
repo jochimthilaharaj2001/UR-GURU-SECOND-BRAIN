@@ -62,9 +62,9 @@ UR GURU  •  DISCOVERY,,,,,,,,,,,
 3 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
 ,,,,,,,,,,,
 API ID,Module,Feature Area,API Name,Method,API Endpoint,Short Description,Priority,Assignee,Status,Access / Role,Jira / PR
-MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject,medium,fee,schedule,demo filters.",Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
-MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
-MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
+MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject, medium, fee, schedule, demo filters.",Must,DEV_1,Done [✓],Public,Verified (DiscoveryTests)
+MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,DEV_1,Done [✓],Public,Verified (DiscoveryTests)
+MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,DEV_1,Done [✓],Public,Verified (DiscoveryTests)
 UR GURU  •  CLASSES,,,,,,,,,,,
 ,,,,,,,,,,,
 12 endpoints  •  grouped by Feature Area  •  project feature IDs included in column C,,,,,,,,,,,
@@ -231,9 +231,9 @@ MVP-02-002,Curriculum,"Streams and subject eligibility [CUR02,CUR03,CUR04,CUR07]
 MVP-02-003,Curriculum,Syllabus and topics [CUR06],List syllabus versions,GET,/api/v1/curriculum/syllabuses,Return available syllabus versions.,Must,DEV_2,Done [✓],Authenticated,PR #curriculum (123 Tests)
 MVP-02-004,Curriculum,Syllabus and topics [CUR06],List syllabus topics,GET,/api/v1/curriculum/topics,Filter topics by subject and syllabus version.,Must,DEV_2,Done [✓],Authenticated,PR #curriculum (123 Tests)
 MVP-02-005,Curriculum,"Academic profile selection [CUR01,CUR04,CUR05,CUR07]",Save student academic profile,PUT,/api/v1/students/me/academic-profile,"Validate grade, stream, medium, at least one eligible subject.",Must,DEV_2,Done [✓],Student,PR #curriculum (123 Tests)
-MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject,medium,fee,schedule,demo filters.",Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
-MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
-MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
+MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject, medium, fee, schedule, demo filters.",Must,DEV_1,Done [✓],Public,Verified (DiscoveryTests)
+MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,DEV_1,Done [✓],Public,Verified (DiscoveryTests)
+MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,DEV_1,Done [✓],Public,Verified (DiscoveryTests)
 MVP-04-001,Classes,Class offerings [CLS01],Create class offering,POST,/api/v1/teacher/classes,Create class without teacher-controlled rate.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-001 (140 Tests)
 MVP-04-002,Classes,Class offerings [CLS01],List my class offerings,GET,/api/v1/teacher/classes,Teacher owned class list and statuses.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-002 (155 Tests)
 MVP-04-003,Classes,Class offerings [CLS01],Edit my class offering,PATCH,/api/v1/teacher/classes/{classId},Update allowed class fields; cannot override price.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-003 (190 Tests)
@@ -340,9 +340,9 @@ MVP-02-002,Curriculum,"Streams and subject eligibility [CUR02,CUR03,CUR04,CUR07]
 MVP-02-003,Curriculum,Syllabus and topics [CUR06],List syllabus versions,GET,/api/v1/curriculum/syllabuses,Return available syllabus versions.,Must,DEV_2,Done [✓],Authenticated,PR #curriculum (123 Tests)
 MVP-02-004,Curriculum,Syllabus and topics [CUR06],List syllabus topics,GET,/api/v1/curriculum/topics,Filter topics by subject and syllabus version.,Must,DEV_2,Done [✓],Authenticated,PR #curriculum (123 Tests)
 MVP-02-005,Curriculum,"Academic profile selection [CUR01,CUR04,CUR05,CUR07]",Save student academic profile,PUT,/api/v1/students/me/academic-profile,"Validate grade, stream, medium, at least one eligible subject.",Must,DEV_2,Done [✓],Student,PR #curriculum (123 Tests)
-MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject,medium,fee,schedule,demo filters.",Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
-MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
-MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,DEV_1,Done [✓],Public,Commit #5b49adc (DiscoveryTests)
+MVP-03-001,Discovery,"Teacher browse / filters [TCH04,TCH05,TCH06,TCH07]",Find approved teachers,GET,/api/v1/teachers,"Search teachers; subject, medium, fee, schedule, demo filters.",Must,DEV_1,Done [✓],Public,Verified (DiscoveryTests)
+MVP-03-002,Discovery,"Public teacher profile [TCH03,TCH07]",View approved teacher,GET,/api/v1/teachers/{teacherId},Public profile only if approved/published/active.,Must,DEV_1,Done [✓],Public,Verified (DiscoveryTests)
+MVP-03-003,Discovery,Teacher class visibility [TCH07],View teacher published classes,GET,/api/v1/teachers/{teacherId}/classes,Only published classes of approved teacher.,Must,DEV_1,Done [✓],Public,Verified (DiscoveryTests)
 MVP-04-001,Classes,Class offerings [CLS01],Create class offering,POST,/api/v1/teacher/classes,Create class without teacher-controlled rate.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-001 (140 Tests)
 MVP-04-002,Classes,Class offerings [CLS01],List my class offerings,GET,/api/v1/teacher/classes,Teacher owned class list and statuses.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-002 (155 Tests)
 MVP-04-003,Classes,Class offerings [CLS01],Edit my class offering,PATCH,/api/v1/teacher/classes/{classId},Update allowed class fields; cannot override price.,Must,DEV_2,Done [✓],Teacher,PR #classes-mvp-04-003 (190 Tests)

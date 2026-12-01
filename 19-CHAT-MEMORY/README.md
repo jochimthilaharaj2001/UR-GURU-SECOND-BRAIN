@@ -11,7 +11,7 @@
 
 | Folder | Role | Owns |
 |---|---|---|
-| [`DEV_1/`](DEV_1/) | **Jochim** (Project Lead / Full Stack Architect) | Architecture decisions, sprint planning, cross-team decisions, stakeholder updates |
+| [`DEV_1/`](DEV_1/) | **S N Juliyad Dinosan** (current workspace identity; older plans used Jochim) | Backend, LiveKit, Discovery, Demo Videos, teacher onboarding, and frontend contributions; see personal log |
 | [`DEV_2/`](DEV_2/) | Backend Developer | C# ASP.NET Core API, Auth, Business Logic, Gateway integration |
 | [`DEV_3/`](DEV_3/) | Frontend Developer | Responsive Web UI — Student & Teacher portal, Admin portal |
 | [`DEV_4/`](DEV_4/) | Database Developer | SQL Server schema, EF Core migrations, queries, ERD maintenance |
