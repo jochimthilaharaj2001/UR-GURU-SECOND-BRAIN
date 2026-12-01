@@ -3,7 +3,7 @@
 **Developer ID:** `DEV_3` (`thulasi970` / Thulasi)
 **Role:** Frontend Developer (Responsive Web Application)
 **Active Branch (`UR-GURU-FRONTEND`):** `feature/student-dev3`
-**Last Updated:** `2026-11-30`
+**Last Updated:** `2026-12-01`
 **Primary Focus:** Student & Teacher responsive web portal, separate Admin portal, forms validation, error handling UX, and theme fidelity.
 
 ---
@@ -20,17 +20,17 @@
 
 ---
 
-## 2. Current Implementation Snapshot (as of 2026-11-30)
+## 2. Current Implementation Snapshot (as of 2026-12-01)
 - **Auth & Onboarding (`apps/web/src/app/features/auth/`):**
-  - Built full auth route suite: Splash, Language Selection (`en`/`si`/`ta`), Welcome/Role Selection, Student Sign-In (`/student/login`), Student Registration (`/student/register`), Student Terms & Privacy (`/student/register/terms`), Email OTP Verification (`/student/verify-email`), Parent/Guardian Consent, and Account Recovery.
-  - Redesigned `/student/login` and `/student/register` as single-screen responsive split-panel layouts with custom hero artwork and adjusted background contrast.
-  - Locked Student Registration academic level to read-only **GCE A/L** (`grade: 12` default payload) and enforced **School** and **District** as required fields (`BR-01`, `BUG-001`).
+  - Built full auth route suite: Splash, Language Selection (`en`/`si`/`ta`), Prototype `ST-03` Welcome/Role Selection (`/auth/welcome` & `/login` with unified blue `Continue as Student →` and `Continue as Teacher →` CTAs and no dev preview button), Authentication Choice (`/auth/choice`), Student Sign-In (`/student/login`), Student Registration (`/student/register`), Student Terms & Privacy (`/student/register/terms`), 6-box Email OTP Verification (`/student/verify-email`), Parent/Guardian Consent, and Account Recovery.
+  - Redesigned `/student/login`, `/student/register`, and `/student/verify-email` as single-screen responsive split-panel layouts with custom hero artwork.
+  - Locked Student Registration academic level to a non-clickable static **`GCE A/L`** display (`grade: 12` default payload) and enforced **School** and **District** as required fields (`BR-01`, `BUG-001`).
   - Added dedicated `/student/register/terms` screen (`StudentTermsComponent`) sourced from BRD v6.2.2 (`BR-21` minor/guardian safeguarding explicit, clean student-facing copy with internal BRD citations kept strictly in code comments) + in-memory form preservation (`StudentRegistrationDraftService`, zero password persistence in URLs or storage).
-  - Configured post-verification flow (`VerifyEmailComponent` + `completeStudentRegistrationSession`) so submitting `/student/register` proceeds to `/student/verify-email`, and verifying the 6-digit OTP code immediately opens `/student/dashboard` without returning to Sign-In.
+  - Delivered full server-backed Registration → Email OTP → Direct Student Dashboard flow: `POST /api/v1/auth/verify-student` atomically confirms the 6-digit OTP and issues real JWT + refresh tokens (`SessionService.acceptBackendSession()`), hydrating `/api/v1/users/me` and routing straight to `/student/dashboard` (supporting resend, invalid-code errors, verification-page reload, and Dashboard reload persistence; SMTP timeout tuned to `45s` for IPv6-fallback Gmail delivery).
 - **Student Portal (`apps/web/src/app/features/student/`):**
   - Delivered full student portal & prototype-mapped screens across Dashboard (`HO-01`), Academic Setup (`/student/onboarding`), Subjects, Teachers, Teacher Matching, Saved List, Demo Videos, Enrollment, Payments (`PY-01`..`PY-06`, `RG-01`..`RG-03`), Notifications, Student Forum (`SF-01`..`SF-03`), AI Learning Assistant (`AI-01`..`AI-04`), My Progress (`PR-01`..`PR-02`), Exam Readiness, Extended Services (Academic Guidance `CN-01`..`CN-03`), Support (`SP-01`..`SP-03`, `FB-02`), Profile, Account Settings, and Continuation Feedback.
-  - Upgraded Student Layout topbar with live search (`HO-02`), interface language switcher (`en`/`ta`/`si`), profile menu dropdown, and accessible Logout confirmation dialog (`ur-guru-logout`), and renamed `"Career Counselling"` to `"Academic Guidance"`.
-  - Hardened `/student/onboarding` reactive stream/subject loading, error retry UX, `SessionService.updateUserProfile()` sync, and Vitest specs (`16/16` web tests + `1/1` admin test passing).
+  - Upgraded Student Layout topbar with live search (`HO-02`), right-aligned notification bell + profile menu dropdown (header language dropdown removed per UX review while preserving saved language preferences & `/auth/language` / `AC-02` selection), accessible Logout confirmation dialog (`ur-guru-logout`), and `"Academic Guidance"` sidebar navigation.
+  - Stabilized post-merge Teacher + Student coexistence across `31/31` web spec files (`1,063/1,063` tests passing), `1/1` admin spec, and `44/44` backend auth/email integration tests.
 
 ---
 
@@ -49,7 +49,7 @@
 I am DEV_3 (Frontend Developer) working on the UR GURU Responsive Web Application (`UR-GURU-FRONTEND`, branch `feature/student-dev3`).
 Please read my context and latest work logs:
 - UR-GURU-SECOND-BRAIN/19-CHAT-MEMORY/DEV_3/CONTEXT.md
-- UR-GURU-SECOND-BRAIN/19-CHAT-MEMORY/DEV_3/WORK-LOG-2026-11-30.md
+- UR-GURU-SECOND-BRAIN/19-CHAT-MEMORY/DEV_3/WORK-LOG-2026-12-01.md
 - UR-GURU-SECOND-BRAIN/19-CHAT-MEMORY/DEV_3/DECISIONS.md
 And our UI prototype:
 - UR-GURU-SECOND-BRAIN/06-UI-UX-DESIGN/MergedScreens2.html
@@ -63,7 +63,8 @@ Maintain the official UR GURU theme, robust form validation with inline errors, 
 ## 5. My Work Logs & Memory Index
 - [`WORK-LOG-2026-11-27.md`](WORK-LOG-2026-11-27.md) — First 54 Student & Auth screens, trilingual i18n (`en`/`si`/`ta`), core auth/session services, PR #4 merge.
 - [`WORK-LOG-2026-11-28.md`](WORK-LOG-2026-11-28.md) — Full-screen Student Sign-In & Registration UI redesign, background contrast tuning, Academic Onboarding UI refresh, PR #6 merge.
-- [`WORK-LOG-2026-11-30.md`](WORK-LOG-2026-11-30.md) — Registration GCE A/L lock & required School/District, `/student/register/terms` consent flow, Onboarding reactive fixes, `"Academic Guidance"` sidebar rename, direct Registration → Dashboard session flow.
+- [`WORK-LOG-2026-11-30.md`](WORK-LOG-2026-11-30.md) — Registration GCE A/L lock & required School/District, `/student/register/terms` consent flow, Onboarding reactive fixes, `"Academic Guidance"` sidebar rename, full Student Portal prototype parity (`SF-01..03`, `PR-01..02`, `AI-01..04`, Exam Readiness, `PY-06`/`RG-01..03`).
+- [`WORK-LOG-2026-12-01.md`](WORK-LOG-2026-12-01.md) — Post-merge conflict stabilization, server-backed `POST /api/v1/auth/verify-student` OTP-to-JWT session exchange, 45s SMTP IPv6-fallback fix, Student Header language dropdown removal, non-clickable `GCE A/L` field, and Prototype `ST-03` `/login` & Teacher button theme alignment.
 - [`DECISIONS.md`](DECISIONS.md) — Frontend technical decisions & rationale.
 - [`BLOCKERS.md`](BLOCKERS.md) — Active cross-team items & backend dependencies.
 - Log any UI state adjustments or API expectation changes in [`../SHARED-DECISIONS/CROSS-TEAM-LOG.md`](../SHARED-DECISIONS/CROSS-TEAM-LOG.md).
