@@ -12,6 +12,7 @@
 | Identity | 13 | 13 | ✅ Done (100%) |
 | Curriculum | 5 | 5 | ✅ Done (100%) |
 | Discovery | 3 | 3 | ✅ Done (100%) |
+| Discovery | 3 | 3 | ✅ Done (100%) |
 | Classes | 12 | 12 | ✅ Done (100%) |
 | Demo Videos | 4 | 4 | ✅ Done (100%) |
 | Live Classes | 7 | 0 | ⚪ Pending (0%) |
