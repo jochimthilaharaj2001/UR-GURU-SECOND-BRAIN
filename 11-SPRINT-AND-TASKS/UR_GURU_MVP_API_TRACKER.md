@@ -1,8 +1,8 @@
 # UR GURU - MVP 104 API Implementation Tracker
 
-**Overall Progress:** 58/104 APIs Completed (55.8%)
-**Last Updated:** 2026-11-30
-**Primary Backend Devs:** DEV_1 (Discovery, Demo Videos), DEV_2 (Identity, Curriculum, Classes, Resources, XACT Source, Support Safety, Community & Notifications Modules Owner)
+**Overall Progress:** 64/104 APIs Completed (61.5%)
+**Last Updated:** 2026-12-01
+**Primary Backend Devs:** DEV_1 (Discovery, Demo Videos), DEV_2 (Identity, Curriculum, Classes, Resources, XACT Source, XACT Teacher, Support Safety, Community & Notifications Modules Owner)
 
 ---
 
@@ -19,7 +19,7 @@
 | Resources | 4 | 4 | ✅ Done (100%) |
 | XACT Source | 4 | 4 | ✅ Done (100%) |
 | XACT Exams | 8 | 0 | ⚪ Pending (0%) |
-| XACT Teacher | 6 | 0 | ⚪ Pending (0%) |
+| XACT Teacher | 6 | 6 | ✅ Done (100%) |
 | Notifications | 3 | 3 | ✅ Done (100%) |
 | Admin | 12 | 0 | ⚪ Pending (0%) |
 | Support Safety | 4 | 4 | ✅ Done (100%) |
@@ -146,12 +146,12 @@
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
 |---|---|---|---|---|---|---|---|
-| [ ] ⏳ Pending | **MVP-11-001** | `POST` | `/api/v1/xact/teacher/papers` | Create teacher MCQ paper (Paper authoring from external IDs [XTA02]) | Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-11-002** | `GET` | `/api/v1/xact/teacher/papers` | List my teacher papers (Teacher papers [XTA02]) | Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-11-003** | `GET` | `/api/v1/xact/teacher/papers/{paperId}` | View teacher paper (Teacher papers [XTA02]) | Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-11-004** | `POST` | `/api/v1/xact/teacher/papers/{paperId}/assign` | Assign paper (Assign to multiple students [XTA05]) | Teacher | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-11-005** | `GET` | `/api/v1/xact/me/assignments` | List assigned papers (Student assignments [XTA07,XTA08]) | Student | Unassigned | Needs verification |
-| [ ] ⏳ Pending | **MVP-11-006** | `GET` | `/api/v1/xact/teacher/assignments/{assignmentId}/results` | Get students assignment results (Assignment results [XTA09]) | Teacher | Unassigned | Needs verification |
+| [x] ✅ Done | **MVP-11-001** | `POST` | `/api/v1/xact/teacher/papers` | Create teacher MCQ paper (Paper authoring from external IDs [XTA02]) | Teacher | DEV_2 | Verified (5 XactTeacherTests + 5 XactSourceTests + 4 OpenApiEndpointTests passed) |
+| [x] ✅ Done | **MVP-11-002** | `GET` | `/api/v1/xact/teacher/papers` | List my teacher papers (Teacher papers [XTA02]) | Teacher | DEV_2 | Verified (5 XactTeacherTests + 5 XactSourceTests + 4 OpenApiEndpointTests passed) |
+| [x] ✅ Done | **MVP-11-003** | `GET` | `/api/v1/xact/teacher/papers/{paperId}` | View teacher paper (Teacher papers [XTA02]) | Teacher | DEV_2 | Verified (5 XactTeacherTests + 5 XactSourceTests + 4 OpenApiEndpointTests passed) |
+| [x] ✅ Done | **MVP-11-004** | `POST` | `/api/v1/xact/teacher/papers/{paperId}/assign` | Assign paper (Assign to multiple students [XTA05]) | Teacher | DEV_2 | Verified (5 XactTeacherTests + 5 XactSourceTests + 4 OpenApiEndpointTests passed) |
+| [x] ✅ Done | **MVP-11-005** | `GET` | `/api/v1/xact/me/assignments` | List assigned papers (Student assignments [XTA07,XTA08]) | Student | DEV_2 | Verified (5 XactTeacherTests + 5 XactSourceTests + 4 OpenApiEndpointTests passed) |
+| [x] ✅ Done | **MVP-11-006** | `GET` | `/api/v1/xact/teacher/assignments/{assignmentId}/results` | Get students assignment results (Assignment results [XTA09]) | Teacher | DEV_2 | Verified (5 XactTeacherTests + 5 XactSourceTests + 4 OpenApiEndpointTests passed) |
 #### Module: Notifications
 
 | Status | API ID | Method | Endpoint | API Name / Feature | Access / Role | Assignee | Verification / PR |
